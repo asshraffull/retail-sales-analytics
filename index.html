@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Retail Sales Analytics — Ash</title>
+<meta name="description" content="A year of synthetic retail sales analysed by month, category and product — the kind of view a shop manager checks before ordering stock." />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+  <p class="eyebrow">Data Analyst Portfolio · Retail</p>
+  <h1>Retail Sales Analytics</h1>
+  <p class="sub">A year of synthetic retail sales analysed by month, category and product — the kind of view a shop manager checks before ordering stock.</p>
+  <span class="badge">Synthetic sample data</span>
+</header>
+<main>
+  <div class="kpis"><div class="kpi"><div class="label">Total revenue</div><div class="value">€34,309.86</div><div class="note">2025, all channels</div></div>
+<div class="kpi"><div class="label">Orders</div><div class="value">1,524</div><div class="note">2,504 units sold</div></div>
+<div class="kpi"><div class="label">Avg order value</div><div class="value">€22.51</div><div class="note">revenue per order</div></div>
+<div class="kpi"><div class="label">Best month</div><div class="value">Dec</div><div class="note">€4,148.69</div></div></div>
+  <div class="grid"><section class="panel"><h2>Revenue by month (€)</h2><canvas id="monthly"></canvas></section>
+<section class="panel"><h2>Revenue by category (€)</h2><canvas id="cats"></canvas></section>
+<section class="panel"><h2>Top products by revenue</h2><table><thead><tr><th class="">Product</th><th class="num">Units</th><th class="num">Revenue</th></tr></thead><tbody><tr><td class="">Sneakers</td><td class="num">89</td><td class="num">€4,764.86</td></tr><tr><td class="">Wireless Earbuds</td><td class="num">92</td><td class="num">€3,133.33</td></tr><tr><td class="">Jeans</td><td class="num">91</td><td class="num">€3,072.19</td></tr><tr><td class="">Power Bank</td><td class="num">92</td><td class="num">€2,221.59</td></tr><tr><td class="">Cutlery Set</td><td class="num">109</td><td class="num">€2,075.75</td></tr><tr><td class="">Hoodie</td><td class="num">69</td><td class="num">€2,006.31</td></tr></tbody></table></section>
+    <section class="panel"><h2>Key insights</h2><ul class="insights"><li><strong>Total revenue €34,309.86</strong> from 1,524 orders (2,504 units), average order value €22.51.</li>
+<li><strong>Clothing</strong> is the top category with €12,167.18 (35.5% of revenue).</li>
+<li>Best month was <strong>Dec</strong> at €4,148.69; December revenue is 100% above January.</li>
+<li>Top product by revenue: <strong>Sneakers</strong> (€4,764.86).</li>
+<li>Online sales make up <strong>30.5%</strong> of revenue.</li></ul></section>
+  </div>
+</main>
+<footer>Built by MD Ashraful Islam Anik · Data is synthetic/sample data generated for portfolio purposes · Analysis: <code>analysis/analyze.py</code></footer>
+<script src="script.js"></script>
+</body>
+</html>
