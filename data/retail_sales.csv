@@ -1,0 +1,1525 @@
+order_id,date,category,product,quantity,unit_price_eur,discount_pct,revenue_eur,channel
+1001,2025-01-04,Groceries,Pasta 500g,1,1.85,0,1.85,In-store
+1002,2025-01-03,Personal Care,Shampoo,2,5.99,0,11.98,In-store
+1003,2025-01-23,Electronics,Wireless Earbuds,2,34.99,5,66.48,In-store
+1004,2025-01-25,Groceries,Milk 1L,1,1.6,10,1.44,Online
+1005,2025-01-25,Home & Kitchen,Water Bottle,1,9.25,0,9.25,In-store
+1006,2025-01-09,Groceries,Rice 5kg,1,8.99,0,8.99,Online
+1007,2025-01-03,Home & Kitchen,Cutlery Set,1,19.5,10,17.55,In-store
+1008,2025-01-07,Home & Kitchen,Cutlery Set,3,19.5,0,58.5,Online
+1009,2025-01-28,Groceries,Olive Oil 1L,2,11.5,15,19.55,In-store
+1010,2025-01-06,Groceries,Pasta 500g,1,1.85,5,1.76,In-store
+1011,2025-01-03,Groceries,Pasta 500g,2,1.85,0,3.7,In-store
+1012,2025-01-21,Groceries,Olive Oil 1L,1,11.5,0,11.5,Online
+1013,2025-01-08,Groceries,Pasta 500g,3,1.85,5,5.27,Online
+1014,2025-01-19,Home & Kitchen,Towel Set,1,15.99,0,15.99,Online
+1015,2025-01-15,Groceries,Coffee 250g,1,6.4,10,5.76,In-store
+1016,2025-01-14,Groceries,Milk 1L,1,1.6,5,1.52,Online
+1017,2025-01-16,Electronics,USB-C Cable,4,9.99,0,39.96,In-store
+1018,2025-01-22,Groceries,Rice 5kg,1,8.99,0,8.99,In-store
+1019,2025-01-09,Groceries,Coffee 250g,2,6.4,0,12.8,Online
+1020,2025-01-18,Personal Care,Shampoo,2,5.99,0,11.98,Online
+1021,2025-01-15,Home & Kitchen,Water Bottle,1,9.25,0,9.25,In-store
+1022,2025-01-17,Home & Kitchen,Water Bottle,4,9.25,5,35.15,Online
+1023,2025-01-07,Personal Care,Toothpaste,3,3.4,0,10.2,In-store
+1024,2025-01-01,Home & Kitchen,Cutlery Set,4,19.5,10,70.2,In-store
+1025,2025-01-27,Electronics,Wireless Earbuds,3,34.99,10,94.47,Online
+1026,2025-01-03,Groceries,Olive Oil 1L,3,11.5,10,31.05,Online
+1027,2025-01-16,Home & Kitchen,Cutlery Set,2,19.5,0,39.0,Online
+1028,2025-01-07,Groceries,Milk 1L,3,1.6,0,4.8,Online
+1029,2025-01-22,Home & Kitchen,Storage Box,2,7.5,0,15.0,In-store
+1030,2025-01-03,Electronics,LED Lamp,1,18.75,0,18.75,In-store
+1031,2025-01-23,Clothing,Jeans,2,34.5,0,69.0,In-store
+1032,2025-01-08,Groceries,Rice 5kg,3,8.99,0,26.97,In-store
+1033,2025-01-19,Electronics,LED Lamp,1,18.75,10,16.88,In-store
+1034,2025-01-04,Groceries,Coffee 250g,2,6.4,0,12.8,In-store
+1035,2025-01-22,Electronics,Power Bank,1,24.99,5,23.74,In-store
+1036,2025-01-28,Clothing,T-Shirt,1,12.99,0,12.99,In-store
+1037,2025-01-09,Groceries,Milk 1L,1,1.6,0,1.6,In-store
+1038,2025-01-18,Personal Care,Shampoo,1,5.99,10,5.39,In-store
+1039,2025-01-25,Clothing,Cap,3,11.25,15,28.69,Online
+1040,2025-01-02,Groceries,Coffee 250g,1,6.4,10,5.76,In-store
+1041,2025-01-15,Groceries,Coffee 250g,1,6.4,5,6.08,In-store
+1042,2025-01-07,Home & Kitchen,Cutlery Set,2,19.5,0,39.0,In-store
+1043,2025-01-11,Personal Care,Soap Pack,2,4.8,0,9.6,In-store
+1044,2025-01-02,Clothing,Cap,3,11.25,0,33.75,Online
+1045,2025-01-28,Groceries,Olive Oil 1L,1,11.5,0,11.5,In-store
+1046,2025-01-20,Groceries,Milk 1L,1,1.6,0,1.6,In-store
+1047,2025-01-07,Clothing,Cap,1,11.25,10,10.12,In-store
+1048,2025-01-10,Groceries,Pasta 500g,1,1.85,0,1.85,In-store
+1049,2025-01-19,Personal Care,Shampoo,1,5.99,0,5.99,Online
+1050,2025-01-12,Groceries,Olive Oil 1L,1,11.5,0,11.5,Online
+1051,2025-01-18,Personal Care,Toothpaste,1,3.4,0,3.4,Online
+1052,2025-01-10,Clothing,Cap,1,11.25,5,10.69,Online
+1053,2025-01-24,Groceries,Olive Oil 1L,1,11.5,10,10.35,In-store
+1054,2025-01-22,Groceries,Milk 1L,1,1.6,0,1.6,In-store
+1055,2025-01-02,Groceries,Coffee 250g,1,6.4,10,5.76,In-store
+1056,2025-01-05,Electronics,Phone Case,1,14.5,0,14.5,In-store
+1057,2025-01-01,Groceries,Coffee 250g,2,6.4,0,12.8,In-store
+1058,2025-01-19,Personal Care,Sunscreen SPF50,1,12.75,5,12.11,In-store
+1059,2025-01-26,Electronics,Wireless Earbuds,1,34.99,10,31.49,Online
+1060,2025-01-04,Groceries,Pasta 500g,1,1.85,0,1.85,In-store
+1061,2025-01-08,Clothing,Sneakers,4,54.99,5,208.96,Online
+1062,2025-01-24,Personal Care,Sunscreen SPF50,3,12.75,0,38.25,Online
+1063,2025-01-26,Home & Kitchen,Towel Set,2,15.99,10,28.78,In-store
+1064,2025-01-16,Groceries,Rice 5kg,1,8.99,0,8.99,In-store
+1065,2025-01-28,Home & Kitchen,Towel Set,1,15.99,5,15.19,In-store
+1066,2025-01-03,Groceries,Olive Oil 1L,1,11.5,0,11.5,Online
+1067,2025-01-18,Groceries,Milk 1L,1,1.6,15,1.36,In-store
+1068,2025-01-09,Groceries,Pasta 500g,1,1.85,15,1.57,In-store
+1069,2025-01-20,Clothing,Hoodie,2,29.99,0,59.98,Online
+1070,2025-01-14,Groceries,Milk 1L,1,1.6,0,1.6,In-store
+1071,2025-01-24,Personal Care,Soap Pack,2,4.8,10,8.64,In-store
+1072,2025-01-20,Electronics,Wireless Earbuds,4,34.99,10,125.96,In-store
+1073,2025-01-11,Home & Kitchen,Water Bottle,1,9.25,0,9.25,In-store
+1074,2025-01-13,Groceries,Olive Oil 1L,1,11.5,0,11.5,In-store
+1075,2025-01-27,Personal Care,Soap Pack,2,4.8,0,9.6,In-store
+1076,2025-01-11,Groceries,Coffee 250g,2,6.4,0,12.8,In-store
+1077,2025-01-26,Electronics,USB-C Cable,1,9.99,5,9.49,Online
+1078,2025-01-11,Clothing,Hoodie,1,29.99,0,29.99,In-store
+1079,2025-01-07,Personal Care,Sunscreen SPF50,2,12.75,0,25.5,In-store
+1080,2025-01-15,Groceries,Coffee 250g,2,6.4,5,12.16,In-store
+1081,2025-01-13,Clothing,Jeans,2,34.5,0,69.0,In-store
+1082,2025-01-04,Clothing,T-Shirt,3,12.99,10,35.07,Online
+1083,2025-01-28,Groceries,Milk 1L,1,1.6,0,1.6,In-store
+1084,2025-01-20,Groceries,Coffee 250g,2,6.4,15,10.88,In-store
+1085,2025-01-17,Home & Kitchen,Towel Set,2,15.99,5,30.38,In-store
+1086,2025-01-16,Personal Care,Hand Cream,3,6.2,5,17.67,In-store
+1087,2025-01-21,Home & Kitchen,Water Bottle,2,9.25,0,18.5,In-store
+1088,2025-01-18,Electronics,Phone Case,1,14.5,0,14.5,In-store
+1089,2025-01-03,Groceries,Coffee 250g,2,6.4,5,12.16,In-store
+1090,2025-01-14,Groceries,Coffee 250g,1,6.4,0,6.4,In-store
+1091,2025-01-13,Home & Kitchen,Non-stick Pan,3,22.99,5,65.52,In-store
+1092,2025-01-27,Personal Care,Toothpaste,2,3.4,10,6.12,In-store
+1093,2025-01-16,Home & Kitchen,Cutlery Set,2,19.5,10,35.1,In-store
+1094,2025-01-26,Electronics,Wireless Earbuds,1,34.99,0,34.99,In-store
+1095,2025-02-13,Home & Kitchen,Storage Box,4,7.5,0,30.0,In-store
+1096,2025-02-15,Clothing,T-Shirt,2,12.99,0,25.98,In-store
+1097,2025-02-25,Groceries,Pasta 500g,1,1.85,0,1.85,Online
+1098,2025-02-01,Groceries,Coffee 250g,1,6.4,0,6.4,Online
+1099,2025-02-21,Groceries,Pasta 500g,1,1.85,0,1.85,In-store
+1100,2025-02-05,Groceries,Olive Oil 1L,1,11.5,0,11.5,In-store
+1101,2025-02-23,Electronics,Wireless Earbuds,2,34.99,0,69.98,In-store
+1102,2025-02-04,Electronics,LED Lamp,2,18.75,5,35.62,Online
+1103,2025-02-10,Groceries,Pasta 500g,1,1.85,0,1.85,In-store
+1104,2025-02-03,Personal Care,Hand Cream,1,6.2,5,5.89,In-store
+1105,2025-02-28,Home & Kitchen,Storage Box,1,7.5,5,7.12,Online
+1106,2025-02-14,Home & Kitchen,Cutlery Set,2,19.5,0,39.0,In-store
+1107,2025-02-16,Groceries,Pasta 500g,1,1.85,0,1.85,In-store
+1108,2025-02-24,Personal Care,Hand Cream,2,6.2,0,12.4,In-store
+1109,2025-02-16,Clothing,Cap,2,11.25,0,22.5,In-store
+1110,2025-02-27,Home & Kitchen,Cutlery Set,1,19.5,10,17.55,Online
+1111,2025-02-20,Groceries,Coffee 250g,1,6.4,0,6.4,In-store
+1112,2025-02-07,Groceries,Coffee 250g,3,6.4,0,19.2,In-store
+1113,2025-02-09,Groceries,Pasta 500g,3,1.85,5,5.27,In-store
+1114,2025-02-16,Electronics,USB-C Cable,1,9.99,5,9.49,In-store
+1115,2025-02-26,Groceries,Coffee 250g,2,6.4,0,12.8,In-store
+1116,2025-02-19,Groceries,Coffee 250g,2,6.4,0,12.8,In-store
+1117,2025-02-11,Clothing,Hoodie,1,29.99,5,28.49,In-store
+1118,2025-02-07,Electronics,Phone Case,1,14.5,0,14.5,In-store
+1119,2025-02-09,Home & Kitchen,Storage Box,1,7.5,5,7.12,Online
+1120,2025-02-27,Personal Care,Soap Pack,2,4.8,15,8.16,In-store
+1121,2025-02-05,Groceries,Olive Oil 1L,1,11.5,5,10.92,In-store
+1122,2025-02-21,Personal Care,Soap Pack,1,4.8,10,4.32,Online
+1123,2025-02-15,Electronics,Wireless Earbuds,2,34.99,0,69.98,In-store
+1124,2025-02-27,Personal Care,Toothpaste,4,3.4,0,13.6,In-store
+1125,2025-02-05,Electronics,LED Lamp,2,18.75,0,37.5,Online
+1126,2025-02-25,Personal Care,Shampoo,4,5.99,0,23.96,In-store
+1127,2025-02-15,Clothing,Cap,1,11.25,0,11.25,Online
+1128,2025-02-20,Groceries,Milk 1L,4,1.6,0,6.4,In-store
+1129,2025-02-07,Personal Care,Shampoo,4,5.99,0,23.96,In-store
+1130,2025-02-01,Groceries,Olive Oil 1L,1,11.5,0,11.5,In-store
+1131,2025-02-23,Clothing,Sneakers,1,54.99,0,54.99,In-store
+1132,2025-02-26,Personal Care,Shampoo,2,5.99,10,10.78,Online
+1133,2025-02-21,Clothing,Jeans,1,34.5,0,34.5,In-store
+1134,2025-02-10,Groceries,Olive Oil 1L,1,11.5,0,11.5,In-store
+1135,2025-02-10,Home & Kitchen,Water Bottle,1,9.25,0,9.25,Online
+1136,2025-02-20,Personal Care,Soap Pack,1,4.8,0,4.8,In-store
+1137,2025-02-08,Electronics,Phone Case,2,14.5,0,29.0,Online
+1138,2025-02-25,Home & Kitchen,Cutlery Set,2,19.5,0,39.0,In-store
+1139,2025-02-17,Groceries,Rice 5kg,2,8.99,0,17.98,In-store
+1140,2025-02-27,Personal Care,Sunscreen SPF50,4,12.75,0,51.0,In-store
+1141,2025-02-04,Groceries,Pasta 500g,1,1.85,0,1.85,Online
+1142,2025-02-27,Groceries,Coffee 250g,1,6.4,10,5.76,Online
+1143,2025-02-25,Groceries,Rice 5kg,1,8.99,0,8.99,In-store
+1144,2025-02-14,Electronics,Wireless Earbuds,2,34.99,0,69.98,In-store
+1145,2025-02-25,Electronics,LED Lamp,2,18.75,0,37.5,In-store
+1146,2025-02-23,Groceries,Olive Oil 1L,3,11.5,0,34.5,In-store
+1147,2025-02-10,Groceries,Milk 1L,2,1.6,5,3.04,In-store
+1148,2025-02-04,Clothing,T-Shirt,1,12.99,5,12.34,In-store
+1149,2025-02-17,Groceries,Olive Oil 1L,1,11.5,5,10.92,Online
+1150,2025-02-18,Electronics,Power Bank,4,24.99,0,99.96,In-store
+1151,2025-02-28,Groceries,Milk 1L,1,1.6,10,1.44,In-store
+1152,2025-02-09,Home & Kitchen,Towel Set,1,15.99,5,15.19,Online
+1153,2025-02-22,Groceries,Pasta 500g,3,1.85,0,5.55,In-store
+1154,2025-02-25,Groceries,Milk 1L,1,1.6,0,1.6,In-store
+1155,2025-02-08,Electronics,Phone Case,3,14.5,15,36.98,In-store
+1156,2025-02-23,Groceries,Coffee 250g,1,6.4,5,6.08,Online
+1157,2025-02-17,Electronics,USB-C Cable,1,9.99,0,9.99,Online
+1158,2025-02-17,Groceries,Rice 5kg,3,8.99,0,26.97,Online
+1159,2025-02-05,Groceries,Olive Oil 1L,1,11.5,0,11.5,In-store
+1160,2025-02-21,Home & Kitchen,Water Bottle,1,9.25,0,9.25,In-store
+1161,2025-02-23,Groceries,Milk 1L,1,1.6,0,1.6,Online
+1162,2025-02-21,Electronics,LED Lamp,1,18.75,0,18.75,Online
+1163,2025-02-04,Groceries,Olive Oil 1L,2,11.5,0,23.0,Online
+1164,2025-02-01,Home & Kitchen,Non-stick Pan,1,22.99,0,22.99,In-store
+1165,2025-02-08,Home & Kitchen,Water Bottle,1,9.25,0,9.25,In-store
+1166,2025-02-28,Clothing,Jeans,1,34.5,0,34.5,In-store
+1167,2025-02-15,Clothing,Sneakers,3,54.99,0,164.97,In-store
+1168,2025-02-10,Electronics,Wireless Earbuds,3,34.99,0,104.97,In-store
+1169,2025-02-10,Groceries,Coffee 250g,4,6.4,15,21.76,In-store
+1170,2025-02-13,Electronics,Phone Case,1,14.5,0,14.5,Online
+1171,2025-02-23,Groceries,Coffee 250g,2,6.4,0,12.8,In-store
+1172,2025-02-22,Personal Care,Hand Cream,1,6.2,0,6.2,Online
+1173,2025-02-10,Personal Care,Soap Pack,2,4.8,5,9.12,Online
+1174,2025-02-09,Groceries,Pasta 500g,1,1.85,0,1.85,In-store
+1175,2025-02-21,Home & Kitchen,Storage Box,2,7.5,10,13.5,In-store
+1176,2025-02-03,Home & Kitchen,Non-stick Pan,2,22.99,5,43.68,Online
+1177,2025-02-18,Groceries,Coffee 250g,1,6.4,0,6.4,Online
+1178,2025-02-09,Electronics,LED Lamp,3,18.75,5,53.44,Online
+1179,2025-02-04,Personal Care,Toothpaste,2,3.4,0,6.8,In-store
+1180,2025-02-13,Groceries,Olive Oil 1L,3,11.5,5,32.77,Online
+1181,2025-02-09,Home & Kitchen,Water Bottle,1,9.25,0,9.25,In-store
+1182,2025-02-12,Electronics,Phone Case,2,14.5,5,27.55,In-store
+1183,2025-02-11,Groceries,Rice 5kg,2,8.99,10,16.18,Online
+1184,2025-02-23,Groceries,Rice 5kg,2,8.99,0,17.98,In-store
+1185,2025-02-16,Electronics,USB-C Cable,1,9.99,0,9.99,In-store
+1186,2025-02-22,Groceries,Milk 1L,1,1.6,0,1.6,Online
+1187,2025-02-05,Home & Kitchen,Cutlery Set,1,19.5,5,18.52,Online
+1188,2025-02-09,Clothing,Sneakers,2,54.99,10,98.98,In-store
+1189,2025-02-12,Electronics,Power Bank,1,24.99,0,24.99,In-store
+1190,2025-02-02,Clothing,Cap,3,11.25,0,33.75,In-store
+1191,2025-02-03,Groceries,Rice 5kg,4,8.99,5,34.16,In-store
+1192,2025-02-11,Clothing,Cap,4,11.25,0,45.0,In-store
+1193,2025-02-18,Groceries,Milk 1L,1,1.6,5,1.52,In-store
+1194,2025-02-20,Groceries,Olive Oil 1L,1,11.5,0,11.5,In-store
+1195,2025-03-22,Personal Care,Soap Pack,1,4.8,0,4.8,Online
+1196,2025-03-11,Groceries,Pasta 500g,2,1.85,0,3.7,In-store
+1197,2025-03-24,Groceries,Olive Oil 1L,2,11.5,0,23.0,In-store
+1198,2025-03-17,Electronics,Phone Case,1,14.5,0,14.5,In-store
+1199,2025-03-01,Clothing,Cap,1,11.25,0,11.25,In-store
+1200,2025-03-23,Electronics,Power Bank,1,24.99,0,24.99,Online
+1201,2025-03-05,Groceries,Rice 5kg,1,8.99,0,8.99,In-store
+1202,2025-03-20,Clothing,Cap,2,11.25,0,22.5,In-store
+1203,2025-03-04,Electronics,LED Lamp,1,18.75,5,17.81,Online
+1204,2025-03-15,Clothing,Cap,2,11.25,0,22.5,Online
+1205,2025-03-11,Electronics,Power Bank,1,24.99,5,23.74,In-store
+1206,2025-03-16,Clothing,Hoodie,4,29.99,0,119.96,In-store
+1207,2025-03-12,Home & Kitchen,Non-stick Pan,1,22.99,5,21.84,Online
+1208,2025-03-22,Clothing,Cap,4,11.25,0,45.0,In-store
+1209,2025-03-10,Electronics,Power Bank,3,24.99,5,71.22,In-store
+1210,2025-03-16,Electronics,LED Lamp,1,18.75,0,18.75,In-store
+1211,2025-03-19,Groceries,Milk 1L,1,1.6,5,1.52,In-store
+1212,2025-03-20,Electronics,LED Lamp,4,18.75,5,71.25,In-store
+1213,2025-03-09,Clothing,Cap,3,11.25,5,32.06,In-store
+1214,2025-03-06,Groceries,Pasta 500g,3,1.85,0,5.55,Online
+1215,2025-03-01,Clothing,Sneakers,1,54.99,5,52.24,In-store
+1216,2025-03-12,Clothing,Sneakers,1,54.99,0,54.99,In-store
+1217,2025-03-05,Groceries,Milk 1L,2,1.6,10,2.88,In-store
+1218,2025-03-16,Clothing,T-Shirt,1,12.99,0,12.99,In-store
+1219,2025-03-14,Electronics,USB-C Cable,2,9.99,0,19.98,In-store
+1220,2025-03-02,Clothing,Cap,1,11.25,0,11.25,In-store
+1221,2025-03-07,Personal Care,Shampoo,1,5.99,0,5.99,Online
+1222,2025-03-24,Home & Kitchen,Water Bottle,1,9.25,0,9.25,In-store
+1223,2025-03-27,Groceries,Milk 1L,2,1.6,0,3.2,In-store
+1224,2025-03-01,Electronics,Power Bank,3,24.99,0,74.97,In-store
+1225,2025-03-23,Groceries,Pasta 500g,2,1.85,0,3.7,In-store
+1226,2025-03-26,Groceries,Coffee 250g,1,6.4,0,6.4,Online
+1227,2025-03-08,Electronics,Phone Case,1,14.5,5,13.77,In-store
+1228,2025-03-11,Electronics,Wireless Earbuds,1,34.99,0,34.99,In-store
+1229,2025-03-17,Home & Kitchen,Non-stick Pan,1,22.99,0,22.99,In-store
+1230,2025-03-27,Home & Kitchen,Water Bottle,2,9.25,5,17.57,In-store
+1231,2025-03-25,Groceries,Pasta 500g,1,1.85,0,1.85,Online
+1232,2025-03-19,Groceries,Coffee 250g,1,6.4,0,6.4,In-store
+1233,2025-03-11,Personal Care,Soap Pack,2,4.8,15,8.16,Online
+1234,2025-03-21,Clothing,Jeans,1,34.5,0,34.5,In-store
+1235,2025-03-15,Groceries,Rice 5kg,1,8.99,0,8.99,In-store
+1236,2025-03-28,Groceries,Pasta 500g,1,1.85,10,1.67,In-store
+1237,2025-03-26,Clothing,Sneakers,1,54.99,0,54.99,Online
+1238,2025-03-16,Groceries,Milk 1L,2,1.6,0,3.2,In-store
+1239,2025-03-11,Personal Care,Hand Cream,1,6.2,10,5.58,Online
+1240,2025-03-15,Groceries,Olive Oil 1L,1,11.5,5,10.92,In-store
+1241,2025-03-14,Clothing,Hoodie,1,29.99,0,29.99,Online
+1242,2025-03-03,Clothing,T-Shirt,2,12.99,0,25.98,In-store
+1243,2025-03-22,Clothing,Sneakers,1,54.99,5,52.24,Online
+1244,2025-03-05,Clothing,Jeans,1,34.5,0,34.5,Online
+1245,2025-03-03,Groceries,Coffee 250g,1,6.4,5,6.08,In-store
+1246,2025-03-27,Electronics,Phone Case,2,14.5,0,29.0,Online
+1247,2025-03-17,Personal Care,Soap Pack,1,4.8,0,4.8,In-store
+1248,2025-03-25,Electronics,USB-C Cable,4,9.99,0,39.96,In-store
+1249,2025-03-26,Groceries,Olive Oil 1L,1,11.5,0,11.5,In-store
+1250,2025-03-25,Home & Kitchen,Cutlery Set,1,19.5,0,19.5,In-store
+1251,2025-03-25,Clothing,Jeans,1,34.5,5,32.77,In-store
+1252,2025-03-24,Personal Care,Hand Cream,1,6.2,0,6.2,In-store
+1253,2025-03-08,Electronics,Phone Case,2,14.5,5,27.55,In-store
+1254,2025-03-22,Groceries,Coffee 250g,3,6.4,0,19.2,Online
+1255,2025-03-17,Personal Care,Hand Cream,2,6.2,5,11.78,In-store
+1256,2025-03-09,Personal Care,Sunscreen SPF50,2,12.75,0,25.5,In-store
+1257,2025-03-28,Electronics,Phone Case,2,14.5,0,29.0,In-store
+1258,2025-03-17,Groceries,Rice 5kg,2,8.99,0,17.98,In-store
+1259,2025-03-01,Electronics,USB-C Cable,2,9.99,10,17.98,In-store
+1260,2025-03-12,Electronics,Phone Case,1,14.5,15,12.32,In-store
+1261,2025-03-26,Groceries,Rice 5kg,3,8.99,0,26.97,In-store
+1262,2025-03-23,Groceries,Coffee 250g,2,6.4,0,12.8,In-store
+1263,2025-03-05,Clothing,T-Shirt,1,12.99,0,12.99,In-store
+1264,2025-03-08,Home & Kitchen,Cutlery Set,1,19.5,5,18.52,In-store
+1265,2025-03-03,Groceries,Coffee 250g,2,6.4,0,12.8,In-store
+1266,2025-03-19,Personal Care,Soap Pack,1,4.8,0,4.8,In-store
+1267,2025-03-19,Groceries,Coffee 250g,1,6.4,0,6.4,In-store
+1268,2025-03-17,Clothing,T-Shirt,1,12.99,0,12.99,In-store
+1269,2025-03-16,Home & Kitchen,Cutlery Set,2,19.5,0,39.0,In-store
+1270,2025-03-26,Electronics,Phone Case,1,14.5,0,14.5,In-store
+1271,2025-03-11,Groceries,Rice 5kg,2,8.99,5,17.08,In-store
+1272,2025-03-25,Electronics,Phone Case,2,14.5,0,29.0,Online
+1273,2025-03-03,Personal Care,Hand Cream,2,6.2,5,11.78,Online
+1274,2025-03-07,Personal Care,Shampoo,1,5.99,0,5.99,Online
+1275,2025-03-18,Groceries,Pasta 500g,1,1.85,15,1.57,In-store
+1276,2025-03-02,Groceries,Olive Oil 1L,1,11.5,10,10.35,Online
+1277,2025-03-13,Groceries,Rice 5kg,2,8.99,0,17.98,Online
+1278,2025-03-23,Personal Care,Hand Cream,1,6.2,0,6.2,In-store
+1279,2025-03-14,Personal Care,Soap Pack,1,4.8,0,4.8,In-store
+1280,2025-03-03,Clothing,Jeans,1,34.5,0,34.5,In-store
+1281,2025-03-23,Groceries,Coffee 250g,2,6.4,0,12.8,In-store
+1282,2025-03-21,Electronics,Phone Case,2,14.5,0,29.0,Online
+1283,2025-03-17,Personal Care,Shampoo,2,5.99,0,11.98,Online
+1284,2025-03-26,Clothing,T-Shirt,1,12.99,0,12.99,In-store
+1285,2025-03-13,Groceries,Olive Oil 1L,2,11.5,0,23.0,Online
+1286,2025-03-12,Groceries,Olive Oil 1L,2,11.5,10,20.7,In-store
+1287,2025-03-21,Groceries,Olive Oil 1L,1,11.5,0,11.5,In-store
+1288,2025-03-13,Personal Care,Shampoo,2,5.99,0,11.98,Online
+1289,2025-03-20,Groceries,Pasta 500g,2,1.85,0,3.7,In-store
+1290,2025-03-03,Personal Care,Hand Cream,1,6.2,0,6.2,In-store
+1291,2025-03-28,Personal Care,Hand Cream,4,6.2,5,23.56,Online
+1292,2025-03-10,Clothing,T-Shirt,1,12.99,0,12.99,Online
+1293,2025-03-04,Home & Kitchen,Storage Box,2,7.5,0,15.0,Online
+1294,2025-03-18,Home & Kitchen,Storage Box,2,7.5,0,15.0,In-store
+1295,2025-03-03,Electronics,LED Lamp,1,18.75,10,16.88,In-store
+1296,2025-03-27,Personal Care,Hand Cream,1,6.2,5,5.89,In-store
+1297,2025-03-22,Groceries,Pasta 500g,2,1.85,0,3.7,In-store
+1298,2025-04-05,Personal Care,Soap Pack,2,4.8,0,9.6,In-store
+1299,2025-04-10,Personal Care,Shampoo,3,5.99,0,17.97,In-store
+1300,2025-04-10,Groceries,Olive Oil 1L,1,11.5,10,10.35,Online
+1301,2025-04-20,Groceries,Milk 1L,1,1.6,0,1.6,In-store
+1302,2025-04-06,Electronics,USB-C Cable,2,9.99,0,19.98,In-store
+1303,2025-04-02,Home & Kitchen,Cutlery Set,1,19.5,10,17.55,Online
+1304,2025-04-09,Groceries,Rice 5kg,4,8.99,5,34.16,In-store
+1305,2025-04-21,Home & Kitchen,Towel Set,2,15.99,0,31.98,In-store
+1306,2025-04-22,Clothing,Hoodie,1,29.99,5,28.49,In-store
+1307,2025-04-15,Electronics,Wireless Earbuds,1,34.99,0,34.99,In-store
+1308,2025-04-28,Clothing,Hoodie,3,29.99,0,89.97,In-store
+1309,2025-04-08,Electronics,Phone Case,1,14.5,0,14.5,In-store
+1310,2025-04-13,Groceries,Olive Oil 1L,1,11.5,0,11.5,Online
+1311,2025-04-24,Electronics,USB-C Cable,2,9.99,10,17.98,In-store
+1312,2025-04-10,Home & Kitchen,Towel Set,4,15.99,0,63.96,In-store
+1313,2025-04-07,Groceries,Coffee 250g,1,6.4,15,5.44,In-store
+1314,2025-04-21,Groceries,Pasta 500g,1,1.85,10,1.67,In-store
+1315,2025-04-09,Groceries,Rice 5kg,3,8.99,0,26.97,Online
+1316,2025-04-18,Home & Kitchen,Water Bottle,1,9.25,0,9.25,In-store
+1317,2025-04-18,Clothing,T-Shirt,1,12.99,0,12.99,In-store
+1318,2025-04-13,Personal Care,Soap Pack,1,4.8,15,4.08,In-store
+1319,2025-04-07,Personal Care,Soap Pack,3,4.8,5,13.68,In-store
+1320,2025-04-11,Electronics,Wireless Earbuds,1,34.99,0,34.99,Online
+1321,2025-04-11,Electronics,USB-C Cable,2,9.99,0,19.98,Online
+1322,2025-04-10,Groceries,Coffee 250g,4,6.4,5,24.32,In-store
+1323,2025-04-10,Electronics,LED Lamp,1,18.75,5,17.81,In-store
+1324,2025-04-19,Groceries,Pasta 500g,2,1.85,15,3.15,In-store
+1325,2025-04-21,Personal Care,Shampoo,2,5.99,0,11.98,Online
+1326,2025-04-16,Home & Kitchen,Cutlery Set,1,19.5,0,19.5,In-store
+1327,2025-04-27,Clothing,Cap,2,11.25,0,22.5,Online
+1328,2025-04-14,Groceries,Rice 5kg,1,8.99,0,8.99,In-store
+1329,2025-04-16,Home & Kitchen,Towel Set,1,15.99,0,15.99,Online
+1330,2025-04-18,Home & Kitchen,Non-stick Pan,2,22.99,0,45.98,In-store
+1331,2025-04-15,Clothing,Cap,1,11.25,15,9.56,Online
+1332,2025-04-22,Electronics,Phone Case,2,14.5,10,26.1,In-store
+1333,2025-04-09,Home & Kitchen,Cutlery Set,1,19.5,15,16.57,In-store
+1334,2025-04-23,Groceries,Pasta 500g,2,1.85,5,3.52,Online
+1335,2025-04-24,Groceries,Pasta 500g,2,1.85,10,3.33,In-store
+1336,2025-04-27,Groceries,Milk 1L,1,1.6,15,1.36,In-store
+1337,2025-04-23,Home & Kitchen,Storage Box,1,7.5,0,7.5,In-store
+1338,2025-04-27,Personal Care,Toothpaste,2,3.4,0,6.8,In-store
+1339,2025-04-19,Personal Care,Toothpaste,1,3.4,0,3.4,In-store
+1340,2025-04-04,Groceries,Milk 1L,1,1.6,0,1.6,In-store
+1341,2025-04-18,Home & Kitchen,Non-stick Pan,2,22.99,0,45.98,Online
+1342,2025-04-10,Groceries,Coffee 250g,1,6.4,0,6.4,In-store
+1343,2025-04-24,Clothing,T-Shirt,2,12.99,0,25.98,Online
+1344,2025-04-02,Personal Care,Sunscreen SPF50,1,12.75,5,12.11,Online
+1345,2025-04-28,Electronics,Power Bank,1,24.99,5,23.74,Online
+1346,2025-04-11,Personal Care,Shampoo,1,5.99,0,5.99,In-store
+1347,2025-04-05,Personal Care,Soap Pack,1,4.8,10,4.32,Online
+1348,2025-04-24,Electronics,USB-C Cable,2,9.99,0,19.98,In-store
+1349,2025-04-10,Groceries,Olive Oil 1L,1,11.5,0,11.5,In-store
+1350,2025-04-13,Home & Kitchen,Storage Box,2,7.5,0,15.0,Online
+1351,2025-04-05,Electronics,Wireless Earbuds,1,34.99,0,34.99,In-store
+1352,2025-04-25,Personal Care,Shampoo,1,5.99,0,5.99,In-store
+1353,2025-04-21,Groceries,Milk 1L,2,1.6,0,3.2,In-store
+1354,2025-04-22,Groceries,Rice 5kg,1,8.99,0,8.99,In-store
+1355,2025-04-10,Personal Care,Toothpaste,2,3.4,0,6.8,In-store
+1356,2025-04-20,Groceries,Olive Oil 1L,1,11.5,0,11.5,In-store
+1357,2025-04-27,Home & Kitchen,Towel Set,2,15.99,5,30.38,In-store
+1358,2025-04-15,Groceries,Milk 1L,3,1.6,0,4.8,In-store
+1359,2025-04-17,Electronics,LED Lamp,1,18.75,5,17.81,In-store
+1360,2025-04-04,Clothing,Jeans,1,34.5,0,34.5,Online
+1361,2025-04-26,Home & Kitchen,Towel Set,1,15.99,0,15.99,In-store
+1362,2025-04-15,Groceries,Coffee 250g,1,6.4,0,6.4,In-store
+1363,2025-04-24,Groceries,Rice 5kg,1,8.99,5,8.54,In-store
+1364,2025-04-02,Groceries,Coffee 250g,1,6.4,0,6.4,Online
+1365,2025-04-25,Groceries,Coffee 250g,1,6.4,0,6.4,In-store
+1366,2025-04-15,Clothing,Sneakers,1,54.99,10,49.49,Online
+1367,2025-04-28,Personal Care,Hand Cream,1,6.2,15,5.27,In-store
+1368,2025-04-13,Clothing,Hoodie,1,29.99,15,25.49,In-store
+1369,2025-04-10,Home & Kitchen,Storage Box,3,7.5,5,21.38,In-store
+1370,2025-04-08,Home & Kitchen,Towel Set,1,15.99,5,15.19,In-store
+1371,2025-04-04,Groceries,Olive Oil 1L,3,11.5,5,32.77,In-store
+1372,2025-04-01,Clothing,Cap,2,11.25,10,20.25,In-store
+1373,2025-04-23,Groceries,Milk 1L,1,1.6,0,1.6,Online
+1374,2025-04-07,Groceries,Rice 5kg,1,8.99,0,8.99,Online
+1375,2025-04-27,Home & Kitchen,Storage Box,1,7.5,0,7.5,Online
+1376,2025-04-11,Clothing,Cap,2,11.25,0,22.5,In-store
+1377,2025-04-02,Personal Care,Soap Pack,1,4.8,0,4.8,In-store
+1378,2025-04-16,Clothing,Jeans,2,34.5,0,69.0,In-store
+1379,2025-04-14,Electronics,Power Bank,2,24.99,0,49.98,In-store
+1380,2025-04-28,Groceries,Olive Oil 1L,2,11.5,0,23.0,In-store
+1381,2025-04-18,Personal Care,Sunscreen SPF50,2,12.75,10,22.95,In-store
+1382,2025-04-07,Electronics,LED Lamp,1,18.75,0,18.75,In-store
+1383,2025-04-24,Groceries,Coffee 250g,3,6.4,0,19.2,Online
+1384,2025-04-28,Groceries,Coffee 250g,2,6.4,0,12.8,In-store
+1385,2025-04-16,Home & Kitchen,Cutlery Set,2,19.5,0,39.0,In-store
+1386,2025-04-07,Personal Care,Toothpaste,4,3.4,0,13.6,Online
+1387,2025-04-23,Groceries,Coffee 250g,3,6.4,0,19.2,In-store
+1388,2025-04-15,Personal Care,Soap Pack,1,4.8,0,4.8,In-store
+1389,2025-04-15,Electronics,Phone Case,1,14.5,10,13.05,In-store
+1390,2025-04-07,Personal Care,Hand Cream,2,6.2,0,12.4,In-store
+1391,2025-04-01,Electronics,LED Lamp,3,18.75,5,53.44,In-store
+1392,2025-04-07,Personal Care,Soap Pack,2,4.8,0,9.6,In-store
+1393,2025-04-22,Electronics,USB-C Cable,1,9.99,0,9.99,In-store
+1394,2025-04-16,Home & Kitchen,Towel Set,4,15.99,0,63.96,In-store
+1395,2025-04-16,Home & Kitchen,Water Bottle,1,9.25,5,8.79,In-store
+1396,2025-04-03,Personal Care,Shampoo,1,5.99,5,5.69,Online
+1397,2025-04-08,Clothing,T-Shirt,1,12.99,5,12.34,In-store
+1398,2025-04-20,Groceries,Olive Oil 1L,1,11.5,0,11.5,In-store
+1399,2025-04-18,Personal Care,Hand Cream,2,6.2,0,12.4,In-store
+1400,2025-04-10,Groceries,Milk 1L,2,1.6,0,3.2,In-store
+1401,2025-04-04,Home & Kitchen,Towel Set,2,15.99,10,28.78,Online
+1402,2025-04-27,Clothing,Jeans,1,34.5,0,34.5,In-store
+1403,2025-04-19,Home & Kitchen,Non-stick Pan,1,22.99,0,22.99,In-store
+1404,2025-04-21,Home & Kitchen,Water Bottle,2,9.25,5,17.57,Online
+1405,2025-05-21,Groceries,Coffee 250g,1,6.4,0,6.4,In-store
+1406,2025-05-11,Groceries,Coffee 250g,3,6.4,0,19.2,In-store
+1407,2025-05-08,Personal Care,Shampoo,3,5.99,10,16.17,In-store
+1408,2025-05-03,Personal Care,Soap Pack,1,4.8,0,4.8,Online
+1409,2025-05-28,Groceries,Milk 1L,2,1.6,0,3.2,In-store
+1410,2025-05-27,Personal Care,Soap Pack,1,4.8,5,4.56,In-store
+1411,2025-05-28,Groceries,Olive Oil 1L,2,11.5,0,23.0,In-store
+1412,2025-05-26,Personal Care,Toothpaste,1,3.4,5,3.23,Online
+1413,2025-05-04,Home & Kitchen,Cutlery Set,2,19.5,0,39.0,In-store
+1414,2025-05-20,Home & Kitchen,Water Bottle,2,9.25,0,18.5,In-store
+1415,2025-05-15,Home & Kitchen,Non-stick Pan,2,22.99,5,43.68,In-store
+1416,2025-05-22,Electronics,Power Bank,1,24.99,0,24.99,In-store
+1417,2025-05-03,Home & Kitchen,Water Bottle,2,9.25,5,17.57,In-store
+1418,2025-05-04,Electronics,USB-C Cable,2,9.99,0,19.98,In-store
+1419,2025-05-05,Personal Care,Hand Cream,1,6.2,0,6.2,In-store
+1420,2025-05-01,Electronics,LED Lamp,2,18.75,0,37.5,In-store
+1421,2025-05-13,Clothing,Cap,2,11.25,0,22.5,In-store
+1422,2025-05-08,Electronics,Wireless Earbuds,2,34.99,0,69.98,In-store
+1423,2025-05-09,Groceries,Coffee 250g,1,6.4,0,6.4,In-store
+1424,2025-05-26,Groceries,Coffee 250g,1,6.4,0,6.4,In-store
+1425,2025-05-20,Groceries,Olive Oil 1L,2,11.5,0,23.0,In-store
+1426,2025-05-27,Groceries,Pasta 500g,1,1.85,0,1.85,In-store
+1427,2025-05-27,Home & Kitchen,Water Bottle,1,9.25,0,9.25,Online
+1428,2025-05-23,Personal Care,Sunscreen SPF50,1,12.75,0,12.75,In-store
+1429,2025-05-23,Groceries,Coffee 250g,4,6.4,0,25.6,In-store
+1430,2025-05-26,Personal Care,Sunscreen SPF50,1,12.75,0,12.75,In-store
+1431,2025-05-06,Groceries,Milk 1L,1,1.6,15,1.36,Online
+1432,2025-05-26,Clothing,Sneakers,4,54.99,0,219.96,In-store
+1433,2025-05-10,Home & Kitchen,Towel Set,2,15.99,0,31.98,In-store
+1434,2025-05-20,Clothing,Sneakers,2,54.99,0,109.98,In-store
+1435,2025-05-14,Electronics,LED Lamp,3,18.75,10,50.62,In-store
+1436,2025-05-20,Home & Kitchen,Water Bottle,2,9.25,5,17.57,In-store
+1437,2025-05-21,Groceries,Olive Oil 1L,2,11.5,0,23.0,In-store
+1438,2025-05-26,Clothing,Sneakers,4,54.99,0,219.96,In-store
+1439,2025-05-18,Groceries,Pasta 500g,1,1.85,5,1.76,In-store
+1440,2025-05-22,Clothing,Sneakers,1,54.99,0,54.99,In-store
+1441,2025-05-10,Electronics,Phone Case,4,14.5,0,58.0,In-store
+1442,2025-05-12,Personal Care,Shampoo,3,5.99,5,17.07,In-store
+1443,2025-05-04,Electronics,USB-C Cable,1,9.99,0,9.99,In-store
+1444,2025-05-23,Home & Kitchen,Water Bottle,1,9.25,0,9.25,In-store
+1445,2025-05-24,Home & Kitchen,Non-stick Pan,2,22.99,0,45.98,In-store
+1446,2025-05-15,Groceries,Olive Oil 1L,1,11.5,0,11.5,In-store
+1447,2025-05-13,Electronics,USB-C Cable,1,9.99,0,9.99,In-store
+1448,2025-05-01,Clothing,Jeans,1,34.5,0,34.5,Online
+1449,2025-05-18,Groceries,Rice 5kg,2,8.99,5,17.08,In-store
+1450,2025-05-16,Groceries,Coffee 250g,1,6.4,0,6.4,In-store
+1451,2025-05-04,Clothing,Cap,1,11.25,0,11.25,In-store
+1452,2025-05-26,Home & Kitchen,Cutlery Set,1,19.5,0,19.5,In-store
+1453,2025-05-08,Clothing,T-Shirt,2,12.99,0,25.98,In-store
+1454,2025-05-05,Groceries,Olive Oil 1L,1,11.5,0,11.5,In-store
+1455,2025-05-21,Electronics,Power Bank,2,24.99,0,49.98,Online
+1456,2025-05-11,Groceries,Olive Oil 1L,1,11.5,0,11.5,Online
+1457,2025-05-07,Clothing,Hoodie,4,29.99,0,119.96,Online
+1458,2025-05-16,Personal Care,Soap Pack,2,4.8,0,9.6,In-store
+1459,2025-05-26,Home & Kitchen,Towel Set,1,15.99,0,15.99,Online
+1460,2025-05-25,Groceries,Pasta 500g,1,1.85,0,1.85,In-store
+1461,2025-05-04,Home & Kitchen,Towel Set,1,15.99,0,15.99,In-store
+1462,2025-05-25,Clothing,Hoodie,1,29.99,5,28.49,Online
+1463,2025-05-25,Clothing,Sneakers,1,54.99,5,52.24,In-store
+1464,2025-05-27,Personal Care,Shampoo,1,5.99,0,5.99,In-store
+1465,2025-05-26,Personal Care,Shampoo,2,5.99,0,11.98,Online
+1466,2025-05-05,Clothing,Cap,2,11.25,0,22.5,Online
+1467,2025-05-20,Home & Kitchen,Non-stick Pan,2,22.99,0,45.98,In-store
+1468,2025-05-28,Groceries,Pasta 500g,1,1.85,0,1.85,In-store
+1469,2025-05-14,Personal Care,Shampoo,1,5.99,5,5.69,Online
+1470,2025-05-05,Personal Care,Sunscreen SPF50,2,12.75,0,25.5,Online
+1471,2025-05-09,Home & Kitchen,Towel Set,1,15.99,0,15.99,In-store
+1472,2025-05-03,Electronics,Wireless Earbuds,2,34.99,10,62.98,In-store
+1473,2025-05-19,Home & Kitchen,Water Bottle,1,9.25,0,9.25,In-store
+1474,2025-05-22,Home & Kitchen,Non-stick Pan,2,22.99,0,45.98,Online
+1475,2025-05-27,Personal Care,Soap Pack,1,4.8,15,4.08,In-store
+1476,2025-05-19,Groceries,Pasta 500g,1,1.85,0,1.85,Online
+1477,2025-05-27,Home & Kitchen,Non-stick Pan,1,22.99,0,22.99,In-store
+1478,2025-05-14,Groceries,Olive Oil 1L,1,11.5,0,11.5,In-store
+1479,2025-05-28,Clothing,Jeans,3,34.5,0,103.5,Online
+1480,2025-05-21,Groceries,Pasta 500g,1,1.85,0,1.85,In-store
+1481,2025-05-14,Electronics,Phone Case,2,14.5,5,27.55,In-store
+1482,2025-05-19,Home & Kitchen,Non-stick Pan,1,22.99,0,22.99,In-store
+1483,2025-05-04,Clothing,T-Shirt,1,12.99,0,12.99,Online
+1484,2025-05-03,Electronics,USB-C Cable,1,9.99,0,9.99,Online
+1485,2025-05-13,Groceries,Pasta 500g,1,1.85,0,1.85,Online
+1486,2025-05-03,Home & Kitchen,Storage Box,2,7.5,0,15.0,In-store
+1487,2025-05-21,Groceries,Olive Oil 1L,1,11.5,5,10.92,Online
+1488,2025-05-03,Personal Care,Soap Pack,2,4.8,10,8.64,Online
+1489,2025-05-14,Groceries,Rice 5kg,2,8.99,0,17.98,In-store
+1490,2025-05-20,Groceries,Pasta 500g,2,1.85,0,3.7,In-store
+1491,2025-05-10,Clothing,T-Shirt,3,12.99,0,38.97,In-store
+1492,2025-05-02,Clothing,Jeans,2,34.5,0,69.0,Online
+1493,2025-05-16,Home & Kitchen,Storage Box,1,7.5,0,7.5,In-store
+1494,2025-05-05,Groceries,Rice 5kg,4,8.99,10,32.36,In-store
+1495,2025-05-25,Home & Kitchen,Towel Set,1,15.99,0,15.99,In-store
+1496,2025-05-09,Personal Care,Shampoo,1,5.99,0,5.99,In-store
+1497,2025-05-17,Personal Care,Hand Cream,1,6.2,0,6.2,Online
+1498,2025-05-20,Electronics,Power Bank,1,24.99,0,24.99,In-store
+1499,2025-05-26,Groceries,Rice 5kg,1,8.99,0,8.99,In-store
+1500,2025-05-22,Groceries,Milk 1L,2,1.6,5,3.04,In-store
+1501,2025-05-02,Groceries,Coffee 250g,2,6.4,5,12.16,In-store
+1502,2025-05-10,Personal Care,Shampoo,1,5.99,0,5.99,In-store
+1503,2025-05-23,Clothing,Jeans,1,34.5,5,32.77,In-store
+1504,2025-05-24,Electronics,Phone Case,1,14.5,5,13.77,In-store
+1505,2025-05-01,Electronics,Phone Case,2,14.5,0,29.0,In-store
+1506,2025-05-19,Electronics,LED Lamp,1,18.75,5,17.81,In-store
+1507,2025-05-19,Electronics,LED Lamp,1,18.75,0,18.75,In-store
+1508,2025-05-04,Groceries,Rice 5kg,3,8.99,0,26.97,In-store
+1509,2025-05-02,Electronics,Wireless Earbuds,3,34.99,0,104.97,In-store
+1510,2025-05-02,Electronics,USB-C Cable,1,9.99,15,8.49,In-store
+1511,2025-05-24,Personal Care,Hand Cream,1,6.2,0,6.2,In-store
+1512,2025-05-02,Home & Kitchen,Cutlery Set,1,19.5,0,19.5,In-store
+1513,2025-06-10,Personal Care,Hand Cream,1,6.2,0,6.2,Online
+1514,2025-06-07,Groceries,Rice 5kg,2,8.99,0,17.98,In-store
+1515,2025-06-16,Home & Kitchen,Cutlery Set,1,19.5,0,19.5,Online
+1516,2025-06-01,Home & Kitchen,Cutlery Set,2,19.5,0,39.0,Online
+1517,2025-06-01,Groceries,Milk 1L,1,1.6,5,1.52,Online
+1518,2025-06-04,Groceries,Coffee 250g,3,6.4,5,18.24,In-store
+1519,2025-06-05,Personal Care,Hand Cream,1,6.2,0,6.2,Online
+1520,2025-06-23,Groceries,Olive Oil 1L,3,11.5,0,34.5,Online
+1521,2025-06-21,Electronics,Wireless Earbuds,2,34.99,0,69.98,Online
+1522,2025-06-05,Groceries,Milk 1L,1,1.6,0,1.6,In-store
+1523,2025-06-27,Groceries,Pasta 500g,3,1.85,0,5.55,Online
+1524,2025-06-05,Groceries,Pasta 500g,1,1.85,10,1.67,Online
+1525,2025-06-11,Clothing,Jeans,1,34.5,0,34.5,In-store
+1526,2025-06-28,Clothing,Jeans,1,34.5,0,34.5,In-store
+1527,2025-06-02,Groceries,Pasta 500g,2,1.85,0,3.7,In-store
+1528,2025-06-12,Personal Care,Sunscreen SPF50,1,12.75,0,12.75,In-store
+1529,2025-06-01,Groceries,Pasta 500g,1,1.85,15,1.57,Online
+1530,2025-06-15,Personal Care,Soap Pack,2,4.8,0,9.6,In-store
+1531,2025-06-08,Home & Kitchen,Non-stick Pan,1,22.99,5,21.84,In-store
+1532,2025-06-03,Home & Kitchen,Water Bottle,2,9.25,10,16.65,In-store
+1533,2025-06-21,Groceries,Rice 5kg,1,8.99,0,8.99,In-store
+1534,2025-06-02,Groceries,Pasta 500g,1,1.85,10,1.67,In-store
+1535,2025-06-14,Clothing,Sneakers,1,54.99,0,54.99,In-store
+1536,2025-06-05,Groceries,Olive Oil 1L,1,11.5,0,11.5,In-store
+1537,2025-06-18,Clothing,Jeans,2,34.5,0,69.0,In-store
+1538,2025-06-26,Groceries,Coffee 250g,1,6.4,0,6.4,In-store
+1539,2025-06-26,Clothing,Cap,2,11.25,15,19.12,Online
+1540,2025-06-11,Electronics,Power Bank,1,24.99,0,24.99,In-store
+1541,2025-06-26,Groceries,Pasta 500g,2,1.85,0,3.7,Online
+1542,2025-06-08,Groceries,Coffee 250g,1,6.4,5,6.08,Online
+1543,2025-06-24,Groceries,Olive Oil 1L,1,11.5,5,10.92,In-store
+1544,2025-06-13,Personal Care,Sunscreen SPF50,2,12.75,15,21.68,In-store
+1545,2025-06-26,Home & Kitchen,Storage Box,1,7.5,0,7.5,Online
+1546,2025-06-19,Electronics,LED Lamp,1,18.75,5,17.81,In-store
+1547,2025-06-16,Clothing,Jeans,3,34.5,5,98.32,In-store
+1548,2025-06-08,Groceries,Rice 5kg,1,8.99,0,8.99,In-store
+1549,2025-06-05,Electronics,Phone Case,3,14.5,0,43.5,In-store
+1550,2025-06-23,Groceries,Pasta 500g,1,1.85,0,1.85,Online
+1551,2025-06-12,Home & Kitchen,Cutlery Set,3,19.5,15,49.73,Online
+1552,2025-06-05,Clothing,Cap,1,11.25,0,11.25,Online
+1553,2025-06-21,Home & Kitchen,Towel Set,2,15.99,15,27.18,In-store
+1554,2025-06-26,Home & Kitchen,Cutlery Set,2,19.5,10,35.1,In-store
+1555,2025-06-10,Clothing,Jeans,1,34.5,5,32.77,In-store
+1556,2025-06-19,Home & Kitchen,Cutlery Set,1,19.5,15,16.57,In-store
+1557,2025-06-16,Clothing,Cap,1,11.25,0,11.25,In-store
+1558,2025-06-21,Home & Kitchen,Storage Box,1,7.5,0,7.5,Online
+1559,2025-06-08,Groceries,Pasta 500g,1,1.85,0,1.85,Online
+1560,2025-06-15,Electronics,Wireless Earbuds,2,34.99,0,69.98,Online
+1561,2025-06-18,Personal Care,Hand Cream,1,6.2,0,6.2,In-store
+1562,2025-06-06,Home & Kitchen,Cutlery Set,2,19.5,0,39.0,In-store
+1563,2025-06-04,Home & Kitchen,Non-stick Pan,1,22.99,0,22.99,In-store
+1564,2025-06-03,Groceries,Coffee 250g,1,6.4,0,6.4,In-store
+1565,2025-06-21,Personal Care,Hand Cream,2,6.2,0,12.4,In-store
+1566,2025-06-07,Personal Care,Sunscreen SPF50,1,12.75,0,12.75,In-store
+1567,2025-06-08,Clothing,Cap,1,11.25,0,11.25,In-store
+1568,2025-06-12,Electronics,LED Lamp,3,18.75,0,56.25,In-store
+1569,2025-06-07,Groceries,Milk 1L,1,1.6,0,1.6,In-store
+1570,2025-06-26,Groceries,Rice 5kg,1,8.99,0,8.99,In-store
+1571,2025-06-06,Electronics,Phone Case,1,14.5,0,14.5,In-store
+1572,2025-06-15,Electronics,USB-C Cable,1,9.99,0,9.99,In-store
+1573,2025-06-22,Home & Kitchen,Cutlery Set,1,19.5,5,18.52,In-store
+1574,2025-06-08,Clothing,Cap,1,11.25,5,10.69,In-store
+1575,2025-06-28,Home & Kitchen,Cutlery Set,1,19.5,0,19.5,Online
+1576,2025-06-28,Clothing,Jeans,1,34.5,0,34.5,Online
+1577,2025-06-20,Electronics,LED Lamp,2,18.75,0,37.5,In-store
+1578,2025-06-07,Personal Care,Hand Cream,1,6.2,15,5.27,Online
+1579,2025-06-07,Groceries,Coffee 250g,1,6.4,0,6.4,Online
+1580,2025-06-26,Clothing,Cap,1,11.25,10,10.12,In-store
+1581,2025-06-17,Electronics,Power Bank,2,24.99,10,44.98,In-store
+1582,2025-06-04,Personal Care,Soap Pack,2,4.8,5,9.12,In-store
+1583,2025-06-04,Groceries,Milk 1L,2,1.6,15,2.72,Online
+1584,2025-06-12,Clothing,T-Shirt,2,12.99,10,23.38,Online
+1585,2025-06-06,Groceries,Coffee 250g,2,6.4,0,12.8,In-store
+1586,2025-06-13,Groceries,Milk 1L,2,1.6,0,3.2,Online
+1587,2025-06-09,Groceries,Olive Oil 1L,1,11.5,0,11.5,Online
+1588,2025-06-28,Groceries,Pasta 500g,1,1.85,5,1.76,Online
+1589,2025-06-15,Groceries,Olive Oil 1L,1,11.5,15,9.78,Online
+1590,2025-06-15,Groceries,Coffee 250g,2,6.4,0,12.8,In-store
+1591,2025-06-27,Home & Kitchen,Towel Set,2,15.99,10,28.78,In-store
+1592,2025-06-05,Home & Kitchen,Non-stick Pan,1,22.99,0,22.99,Online
+1593,2025-06-27,Clothing,Cap,1,11.25,0,11.25,In-store
+1594,2025-06-23,Groceries,Rice 5kg,1,8.99,10,8.09,In-store
+1595,2025-06-04,Electronics,Power Bank,1,24.99,0,24.99,Online
+1596,2025-06-28,Groceries,Coffee 250g,2,6.4,0,12.8,In-store
+1597,2025-06-24,Clothing,Hoodie,1,29.99,10,26.99,Online
+1598,2025-06-19,Groceries,Rice 5kg,1,8.99,0,8.99,Online
+1599,2025-06-09,Groceries,Olive Oil 1L,2,11.5,0,23.0,In-store
+1600,2025-06-06,Electronics,Wireless Earbuds,1,34.99,0,34.99,In-store
+1601,2025-06-23,Groceries,Pasta 500g,2,1.85,10,3.33,Online
+1602,2025-06-15,Clothing,Sneakers,3,54.99,10,148.47,In-store
+1603,2025-06-04,Electronics,LED Lamp,2,18.75,0,37.5,In-store
+1604,2025-06-10,Personal Care,Toothpaste,2,3.4,0,6.8,In-store
+1605,2025-06-11,Groceries,Rice 5kg,1,8.99,0,8.99,Online
+1606,2025-06-08,Groceries,Pasta 500g,1,1.85,0,1.85,Online
+1607,2025-06-05,Home & Kitchen,Cutlery Set,1,19.5,0,19.5,Online
+1608,2025-06-13,Clothing,Hoodie,1,29.99,0,29.99,Online
+1609,2025-06-23,Clothing,Cap,2,11.25,0,22.5,In-store
+1610,2025-06-17,Clothing,Sneakers,3,54.99,0,164.97,In-store
+1611,2025-06-05,Groceries,Milk 1L,1,1.6,0,1.6,Online
+1612,2025-06-22,Home & Kitchen,Cutlery Set,2,19.5,0,39.0,Online
+1613,2025-06-10,Clothing,Jeans,1,34.5,5,32.77,In-store
+1614,2025-06-28,Personal Care,Toothpaste,1,3.4,0,3.4,In-store
+1615,2025-06-16,Groceries,Milk 1L,2,1.6,0,3.2,Online
+1616,2025-06-28,Electronics,Power Bank,1,24.99,0,24.99,Online
+1617,2025-06-15,Groceries,Olive Oil 1L,1,11.5,15,9.78,In-store
+1618,2025-06-21,Personal Care,Sunscreen SPF50,2,12.75,0,25.5,Online
+1619,2025-06-25,Groceries,Rice 5kg,1,8.99,0,8.99,Online
+1620,2025-06-03,Clothing,Jeans,1,34.5,5,32.77,In-store
+1621,2025-06-13,Electronics,Power Bank,1,24.99,15,21.24,In-store
+1622,2025-06-25,Clothing,Hoodie,4,29.99,10,107.96,Online
+1623,2025-06-23,Groceries,Rice 5kg,2,8.99,0,17.98,Online
+1624,2025-06-06,Groceries,Rice 5kg,1,8.99,0,8.99,In-store
+1625,2025-06-17,Groceries,Pasta 500g,1,1.85,0,1.85,In-store
+1626,2025-06-12,Personal Care,Sunscreen SPF50,1,12.75,10,11.47,Online
+1627,2025-06-05,Groceries,Coffee 250g,1,6.4,0,6.4,In-store
+1628,2025-06-21,Groceries,Milk 1L,1,1.6,0,1.6,Online
+1629,2025-06-20,Electronics,Phone Case,2,14.5,0,29.0,Online
+1630,2025-06-15,Clothing,T-Shirt,1,12.99,0,12.99,In-store
+1631,2025-06-22,Clothing,Sneakers,2,54.99,0,109.98,In-store
+1632,2025-06-20,Groceries,Rice 5kg,2,8.99,0,17.98,Online
+1633,2025-06-10,Electronics,Wireless Earbuds,1,34.99,0,34.99,In-store
+1634,2025-06-27,Groceries,Olive Oil 1L,2,11.5,5,21.85,In-store
+1635,2025-06-16,Groceries,Coffee 250g,1,6.4,0,6.4,Online
+1636,2025-06-22,Clothing,Sneakers,1,54.99,0,54.99,In-store
+1637,2025-06-03,Groceries,Milk 1L,2,1.6,0,3.2,Online
+1638,2025-06-15,Groceries,Rice 5kg,3,8.99,0,26.97,Online
+1639,2025-06-28,Groceries,Coffee 250g,1,6.4,5,6.08,In-store
+1640,2025-07-28,Electronics,Phone Case,1,14.5,0,14.5,Online
+1641,2025-07-12,Groceries,Olive Oil 1L,2,11.5,0,23.0,Online
+1642,2025-07-27,Personal Care,Toothpaste,3,3.4,0,10.2,In-store
+1643,2025-07-13,Groceries,Coffee 250g,4,6.4,0,25.6,Online
+1644,2025-07-04,Electronics,Power Bank,2,24.99,5,47.48,In-store
+1645,2025-07-16,Home & Kitchen,Storage Box,1,7.5,10,6.75,Online
+1646,2025-07-20,Clothing,Jeans,2,34.5,5,65.55,In-store
+1647,2025-07-14,Clothing,Jeans,1,34.5,0,34.5,In-store
+1648,2025-07-17,Groceries,Pasta 500g,1,1.85,10,1.67,Online
+1649,2025-07-28,Clothing,Cap,1,11.25,15,9.56,In-store
+1650,2025-07-08,Clothing,Cap,1,11.25,0,11.25,In-store
+1651,2025-07-20,Clothing,Sneakers,1,54.99,5,52.24,In-store
+1652,2025-07-16,Clothing,Jeans,1,34.5,0,34.5,Online
+1653,2025-07-09,Groceries,Coffee 250g,1,6.4,0,6.4,In-store
+1654,2025-07-15,Groceries,Coffee 250g,1,6.4,0,6.4,In-store
+1655,2025-07-04,Clothing,T-Shirt,3,12.99,0,38.97,Online
+1656,2025-07-18,Home & Kitchen,Non-stick Pan,1,22.99,0,22.99,In-store
+1657,2025-07-17,Home & Kitchen,Cutlery Set,4,19.5,0,78.0,In-store
+1658,2025-07-02,Clothing,Sneakers,4,54.99,0,219.96,Online
+1659,2025-07-16,Home & Kitchen,Water Bottle,2,9.25,0,18.5,Online
+1660,2025-07-08,Electronics,Power Bank,1,24.99,5,23.74,In-store
+1661,2025-07-04,Electronics,Phone Case,1,14.5,0,14.5,In-store
+1662,2025-07-14,Groceries,Olive Oil 1L,2,11.5,5,21.85,In-store
+1663,2025-07-07,Clothing,Jeans,1,34.5,10,31.05,In-store
+1664,2025-07-21,Home & Kitchen,Water Bottle,1,9.25,0,9.25,Online
+1665,2025-07-17,Clothing,Sneakers,1,54.99,0,54.99,In-store
+1666,2025-07-14,Electronics,LED Lamp,2,18.75,0,37.5,Online
+1667,2025-07-23,Electronics,LED Lamp,2,18.75,10,33.75,In-store
+1668,2025-07-20,Home & Kitchen,Storage Box,1,7.5,0,7.5,Online
+1669,2025-07-23,Electronics,Power Bank,1,24.99,0,24.99,Online
+1670,2025-07-05,Groceries,Pasta 500g,4,1.85,0,7.4,In-store
+1671,2025-07-28,Clothing,Cap,1,11.25,5,10.69,In-store
+1672,2025-07-20,Home & Kitchen,Cutlery Set,2,19.5,0,39.0,Online
+1673,2025-07-06,Clothing,Jeans,4,34.5,0,138.0,In-store
+1674,2025-07-18,Home & Kitchen,Water Bottle,2,9.25,5,17.57,In-store
+1675,2025-07-18,Clothing,Sneakers,2,54.99,10,98.98,In-store
+1676,2025-07-05,Home & Kitchen,Non-stick Pan,1,22.99,0,22.99,In-store
+1677,2025-07-10,Groceries,Pasta 500g,2,1.85,0,3.7,Online
+1678,2025-07-25,Groceries,Rice 5kg,2,8.99,0,17.98,In-store
+1679,2025-07-24,Electronics,Power Bank,1,24.99,10,22.49,In-store
+1680,2025-07-26,Groceries,Milk 1L,1,1.6,0,1.6,Online
+1681,2025-07-26,Groceries,Rice 5kg,3,8.99,0,26.97,Online
+1682,2025-07-07,Groceries,Milk 1L,1,1.6,5,1.52,In-store
+1683,2025-07-23,Home & Kitchen,Towel Set,2,15.99,10,28.78,Online
+1684,2025-07-25,Electronics,LED Lamp,1,18.75,0,18.75,Online
+1685,2025-07-06,Groceries,Coffee 250g,1,6.4,0,6.4,Online
+1686,2025-07-18,Home & Kitchen,Non-stick Pan,1,22.99,0,22.99,In-store
+1687,2025-07-05,Groceries,Pasta 500g,1,1.85,0,1.85,In-store
+1688,2025-07-20,Personal Care,Soap Pack,1,4.8,10,4.32,Online
+1689,2025-07-23,Groceries,Milk 1L,2,1.6,0,3.2,In-store
+1690,2025-07-06,Groceries,Olive Oil 1L,1,11.5,5,10.92,In-store
+1691,2025-07-22,Clothing,T-Shirt,1,12.99,10,11.69,In-store
+1692,2025-07-16,Electronics,USB-C Cable,4,9.99,0,39.96,Online
+1693,2025-07-08,Home & Kitchen,Non-stick Pan,1,22.99,0,22.99,Online
+1694,2025-07-11,Clothing,Cap,1,11.25,0,11.25,In-store
+1695,2025-07-10,Home & Kitchen,Non-stick Pan,1,22.99,0,22.99,In-store
+1696,2025-07-16,Electronics,Phone Case,1,14.5,0,14.5,In-store
+1697,2025-07-04,Personal Care,Sunscreen SPF50,1,12.75,0,12.75,In-store
+1698,2025-07-07,Personal Care,Soap Pack,1,4.8,0,4.8,In-store
+1699,2025-07-27,Home & Kitchen,Towel Set,3,15.99,0,47.97,Online
+1700,2025-07-24,Personal Care,Hand Cream,2,6.2,10,11.16,Online
+1701,2025-07-06,Groceries,Pasta 500g,1,1.85,0,1.85,Online
+1702,2025-07-14,Clothing,Cap,2,11.25,10,20.25,In-store
+1703,2025-07-04,Clothing,Sneakers,1,54.99,0,54.99,In-store
+1704,2025-07-02,Clothing,Cap,1,11.25,5,10.69,Online
+1705,2025-07-10,Groceries,Milk 1L,1,1.6,5,1.52,In-store
+1706,2025-07-01,Groceries,Coffee 250g,1,6.4,5,6.08,In-store
+1707,2025-07-28,Clothing,Jeans,2,34.5,5,65.55,In-store
+1708,2025-07-26,Personal Care,Sunscreen SPF50,1,12.75,10,11.47,Online
+1709,2025-07-04,Clothing,T-Shirt,2,12.99,0,25.98,In-store
+1710,2025-07-10,Clothing,Sneakers,1,54.99,10,49.49,In-store
+1711,2025-07-28,Home & Kitchen,Water Bottle,1,9.25,10,8.33,In-store
+1712,2025-07-04,Groceries,Olive Oil 1L,2,11.5,0,23.0,In-store
+1713,2025-07-18,Home & Kitchen,Non-stick Pan,3,22.99,10,62.07,In-store
+1714,2025-07-07,Clothing,Hoodie,2,29.99,0,59.98,Online
+1715,2025-07-08,Electronics,Phone Case,1,14.5,0,14.5,In-store
+1716,2025-07-20,Clothing,Jeans,1,34.5,0,34.5,In-store
+1717,2025-07-11,Home & Kitchen,Storage Box,2,7.5,0,15.0,Online
+1718,2025-07-24,Groceries,Pasta 500g,1,1.85,0,1.85,In-store
+1719,2025-07-16,Groceries,Pasta 500g,1,1.85,5,1.76,In-store
+1720,2025-07-21,Electronics,Phone Case,1,14.5,0,14.5,In-store
+1721,2025-07-24,Home & Kitchen,Storage Box,3,7.5,0,22.5,Online
+1722,2025-07-21,Groceries,Rice 5kg,3,8.99,5,25.62,In-store
+1723,2025-07-02,Clothing,Sneakers,2,54.99,0,109.98,In-store
+1724,2025-07-12,Clothing,Cap,1,11.25,5,10.69,In-store
+1725,2025-07-15,Personal Care,Soap Pack,2,4.8,0,9.6,In-store
+1726,2025-07-28,Groceries,Pasta 500g,1,1.85,0,1.85,Online
+1727,2025-07-06,Personal Care,Sunscreen SPF50,2,12.75,0,25.5,In-store
+1728,2025-07-12,Personal Care,Sunscreen SPF50,2,12.75,0,25.5,In-store
+1729,2025-07-02,Home & Kitchen,Storage Box,1,7.5,0,7.5,In-store
+1730,2025-07-02,Electronics,Phone Case,1,14.5,10,13.05,In-store
+1731,2025-07-27,Clothing,T-Shirt,2,12.99,0,25.98,In-store
+1732,2025-07-21,Home & Kitchen,Cutlery Set,1,19.5,0,19.5,In-store
+1733,2025-07-08,Clothing,T-Shirt,1,12.99,0,12.99,In-store
+1734,2025-07-20,Electronics,Phone Case,1,14.5,0,14.5,In-store
+1735,2025-07-21,Personal Care,Hand Cream,1,6.2,0,6.2,In-store
+1736,2025-07-04,Groceries,Olive Oil 1L,1,11.5,5,10.92,In-store
+1737,2025-07-16,Electronics,Phone Case,2,14.5,0,29.0,In-store
+1738,2025-07-19,Clothing,Sneakers,1,54.99,0,54.99,In-store
+1739,2025-07-02,Groceries,Milk 1L,1,1.6,0,1.6,In-store
+1740,2025-07-19,Personal Care,Soap Pack,4,4.8,0,19.2,In-store
+1741,2025-07-20,Personal Care,Toothpaste,4,3.4,0,13.6,Online
+1742,2025-07-05,Personal Care,Sunscreen SPF50,1,12.75,0,12.75,Online
+1743,2025-07-06,Home & Kitchen,Storage Box,2,7.5,0,15.0,Online
+1744,2025-07-13,Electronics,Power Bank,2,24.99,0,49.98,In-store
+1745,2025-07-22,Groceries,Olive Oil 1L,1,11.5,10,10.35,In-store
+1746,2025-07-20,Groceries,Rice 5kg,1,8.99,10,8.09,In-store
+1747,2025-07-22,Home & Kitchen,Cutlery Set,2,19.5,0,39.0,In-store
+1748,2025-07-21,Clothing,T-Shirt,3,12.99,5,37.02,In-store
+1749,2025-07-26,Electronics,Wireless Earbuds,2,34.99,0,69.98,In-store
+1750,2025-07-25,Home & Kitchen,Water Bottle,2,9.25,5,17.57,Online
+1751,2025-07-08,Clothing,Sneakers,1,54.99,0,54.99,Online
+1752,2025-07-07,Groceries,Milk 1L,3,1.6,0,4.8,In-store
+1753,2025-07-01,Home & Kitchen,Non-stick Pan,2,22.99,0,45.98,In-store
+1754,2025-07-14,Groceries,Pasta 500g,1,1.85,0,1.85,In-store
+1755,2025-07-09,Groceries,Milk 1L,1,1.6,0,1.6,Online
+1756,2025-07-16,Electronics,USB-C Cable,1,9.99,5,9.49,In-store
+1757,2025-07-12,Clothing,Sneakers,1,54.99,0,54.99,Online
+1758,2025-07-24,Electronics,USB-C Cable,3,9.99,0,29.97,In-store
+1759,2025-07-26,Home & Kitchen,Storage Box,1,7.5,0,7.5,In-store
+1760,2025-07-01,Clothing,T-Shirt,1,12.99,15,11.04,Online
+1761,2025-07-03,Home & Kitchen,Towel Set,3,15.99,0,47.97,In-store
+1762,2025-07-13,Electronics,LED Lamp,1,18.75,0,18.75,In-store
+1763,2025-07-06,Clothing,Cap,1,11.25,5,10.69,In-store
+1764,2025-08-20,Groceries,Milk 1L,1,1.6,0,1.6,In-store
+1765,2025-08-08,Home & Kitchen,Cutlery Set,1,19.5,0,19.5,In-store
+1766,2025-08-12,Personal Care,Shampoo,4,5.99,5,22.76,In-store
+1767,2025-08-03,Electronics,USB-C Cable,1,9.99,5,9.49,Online
+1768,2025-08-27,Clothing,Cap,3,11.25,0,33.75,In-store
+1769,2025-08-01,Clothing,Jeans,1,34.5,0,34.5,In-store
+1770,2025-08-11,Electronics,Wireless Earbuds,2,34.99,0,69.98,Online
+1771,2025-08-19,Home & Kitchen,Water Bottle,3,9.25,5,26.36,In-store
+1772,2025-08-25,Electronics,Power Bank,2,24.99,5,47.48,In-store
+1773,2025-08-16,Home & Kitchen,Towel Set,3,15.99,10,43.17,In-store
+1774,2025-08-11,Groceries,Olive Oil 1L,2,11.5,0,23.0,In-store
+1775,2025-08-08,Electronics,LED Lamp,1,18.75,5,17.81,In-store
+1776,2025-08-16,Electronics,Phone Case,1,14.5,10,13.05,In-store
+1777,2025-08-22,Groceries,Milk 1L,1,1.6,10,1.44,Online
+1778,2025-08-09,Groceries,Olive Oil 1L,1,11.5,0,11.5,In-store
+1779,2025-08-25,Groceries,Olive Oil 1L,3,11.5,0,34.5,In-store
+1780,2025-08-18,Personal Care,Hand Cream,2,6.2,5,11.78,Online
+1781,2025-08-19,Home & Kitchen,Water Bottle,2,9.25,0,18.5,Online
+1782,2025-08-19,Electronics,LED Lamp,1,18.75,0,18.75,In-store
+1783,2025-08-17,Clothing,Sneakers,1,54.99,0,54.99,In-store
+1784,2025-08-17,Personal Care,Sunscreen SPF50,1,12.75,0,12.75,In-store
+1785,2025-08-04,Clothing,T-Shirt,2,12.99,0,25.98,In-store
+1786,2025-08-09,Clothing,Hoodie,1,29.99,0,29.99,In-store
+1787,2025-08-14,Clothing,Hoodie,1,29.99,0,29.99,Online
+1788,2025-08-05,Electronics,Power Bank,1,24.99,0,24.99,Online
+1789,2025-08-18,Clothing,T-Shirt,2,12.99,5,24.68,In-store
+1790,2025-08-16,Electronics,USB-C Cable,2,9.99,5,18.98,Online
+1791,2025-08-21,Groceries,Coffee 250g,1,6.4,10,5.76,In-store
+1792,2025-08-19,Home & Kitchen,Towel Set,1,15.99,0,15.99,In-store
+1793,2025-08-16,Groceries,Olive Oil 1L,1,11.5,5,10.92,Online
+1794,2025-08-18,Groceries,Pasta 500g,1,1.85,0,1.85,Online
+1795,2025-08-22,Groceries,Rice 5kg,1,8.99,0,8.99,Online
+1796,2025-08-25,Groceries,Milk 1L,2,1.6,0,3.2,In-store
+1797,2025-08-03,Groceries,Milk 1L,1,1.6,5,1.52,In-store
+1798,2025-08-11,Groceries,Olive Oil 1L,3,11.5,0,34.5,In-store
+1799,2025-08-06,Clothing,Sneakers,3,54.99,0,164.97,In-store
+1800,2025-08-13,Groceries,Pasta 500g,2,1.85,0,3.7,In-store
+1801,2025-08-15,Electronics,Phone Case,2,14.5,0,29.0,In-store
+1802,2025-08-09,Groceries,Rice 5kg,1,8.99,0,8.99,Online
+1803,2025-08-04,Home & Kitchen,Non-stick Pan,1,22.99,0,22.99,In-store
+1804,2025-08-17,Personal Care,Soap Pack,1,4.8,5,4.56,Online
+1805,2025-08-13,Groceries,Pasta 500g,2,1.85,0,3.7,In-store
+1806,2025-08-17,Groceries,Pasta 500g,1,1.85,0,1.85,Online
+1807,2025-08-16,Groceries,Pasta 500g,3,1.85,0,5.55,In-store
+1808,2025-08-23,Personal Care,Toothpaste,1,3.4,0,3.4,In-store
+1809,2025-08-19,Clothing,Sneakers,2,54.99,0,109.98,In-store
+1810,2025-08-18,Clothing,Cap,1,11.25,0,11.25,In-store
+1811,2025-08-10,Groceries,Pasta 500g,1,1.85,0,1.85,In-store
+1812,2025-08-01,Clothing,Jeans,1,34.5,0,34.5,Online
+1813,2025-08-26,Electronics,Power Bank,1,24.99,5,23.74,In-store
+1814,2025-08-18,Groceries,Rice 5kg,1,8.99,0,8.99,In-store
+1815,2025-08-03,Groceries,Coffee 250g,2,6.4,0,12.8,In-store
+1816,2025-08-10,Groceries,Milk 1L,2,1.6,0,3.2,In-store
+1817,2025-08-06,Clothing,Hoodie,1,29.99,10,26.99,In-store
+1818,2025-08-20,Groceries,Coffee 250g,2,6.4,0,12.8,In-store
+1819,2025-08-06,Groceries,Olive Oil 1L,1,11.5,0,11.5,Online
+1820,2025-08-08,Groceries,Olive Oil 1L,2,11.5,5,21.85,In-store
+1821,2025-08-26,Groceries,Olive Oil 1L,1,11.5,0,11.5,In-store
+1822,2025-08-05,Electronics,Wireless Earbuds,1,34.99,5,33.24,In-store
+1823,2025-08-27,Home & Kitchen,Non-stick Pan,1,22.99,0,22.99,In-store
+1824,2025-08-08,Electronics,Wireless Earbuds,1,34.99,5,33.24,In-store
+1825,2025-08-15,Personal Care,Sunscreen SPF50,2,12.75,0,25.5,Online
+1826,2025-08-10,Groceries,Olive Oil 1L,1,11.5,0,11.5,Online
+1827,2025-08-04,Groceries,Rice 5kg,2,8.99,0,17.98,In-store
+1828,2025-08-22,Clothing,Jeans,1,34.5,0,34.5,In-store
+1829,2025-08-09,Groceries,Coffee 250g,1,6.4,0,6.4,In-store
+1830,2025-08-26,Electronics,USB-C Cable,1,9.99,0,9.99,Online
+1831,2025-08-06,Clothing,Jeans,1,34.5,0,34.5,In-store
+1832,2025-08-21,Clothing,Hoodie,3,29.99,15,76.47,In-store
+1833,2025-08-05,Electronics,USB-C Cable,2,9.99,5,18.98,In-store
+1834,2025-08-26,Groceries,Milk 1L,2,1.6,5,3.04,Online
+1835,2025-08-05,Home & Kitchen,Non-stick Pan,2,22.99,0,45.98,In-store
+1836,2025-08-16,Groceries,Coffee 250g,2,6.4,0,12.8,In-store
+1837,2025-08-28,Groceries,Pasta 500g,1,1.85,0,1.85,Online
+1838,2025-08-15,Personal Care,Soap Pack,1,4.8,0,4.8,In-store
+1839,2025-08-17,Groceries,Pasta 500g,1,1.85,5,1.76,In-store
+1840,2025-08-20,Groceries,Rice 5kg,2,8.99,0,17.98,In-store
+1841,2025-08-22,Home & Kitchen,Cutlery Set,2,19.5,0,39.0,In-store
+1842,2025-08-11,Clothing,Cap,1,11.25,0,11.25,In-store
+1843,2025-08-06,Clothing,T-Shirt,1,12.99,10,11.69,Online
+1844,2025-08-21,Groceries,Coffee 250g,1,6.4,0,6.4,Online
+1845,2025-08-02,Clothing,Cap,2,11.25,0,22.5,In-store
+1846,2025-08-21,Clothing,T-Shirt,1,12.99,10,11.69,In-store
+1847,2025-08-12,Personal Care,Shampoo,1,5.99,0,5.99,In-store
+1848,2025-08-02,Personal Care,Hand Cream,2,6.2,5,11.78,Online
+1849,2025-08-03,Groceries,Rice 5kg,2,8.99,5,17.08,Online
+1850,2025-08-13,Personal Care,Shampoo,1,5.99,0,5.99,In-store
+1851,2025-08-18,Clothing,Jeans,2,34.5,10,62.1,Online
+1852,2025-08-22,Electronics,Wireless Earbuds,2,34.99,0,69.98,In-store
+1853,2025-08-13,Clothing,T-Shirt,1,12.99,0,12.99,In-store
+1854,2025-08-12,Clothing,Cap,4,11.25,0,45.0,Online
+1855,2025-08-21,Clothing,Hoodie,3,29.99,0,89.97,In-store
+1856,2025-08-13,Home & Kitchen,Cutlery Set,1,19.5,0,19.5,Online
+1857,2025-08-13,Personal Care,Toothpaste,1,3.4,0,3.4,In-store
+1858,2025-08-10,Groceries,Pasta 500g,2,1.85,0,3.7,In-store
+1859,2025-08-27,Personal Care,Sunscreen SPF50,3,12.75,0,38.25,Online
+1860,2025-08-19,Home & Kitchen,Cutlery Set,1,19.5,0,19.5,In-store
+1861,2025-08-19,Groceries,Pasta 500g,1,1.85,0,1.85,In-store
+1862,2025-08-07,Groceries,Pasta 500g,1,1.85,0,1.85,Online
+1863,2025-08-23,Home & Kitchen,Towel Set,1,15.99,5,15.19,Online
+1864,2025-08-24,Home & Kitchen,Non-stick Pan,2,22.99,0,45.98,Online
+1865,2025-08-27,Electronics,Wireless Earbuds,3,34.99,0,104.97,In-store
+1866,2025-08-21,Personal Care,Shampoo,3,5.99,0,17.97,Online
+1867,2025-08-11,Personal Care,Hand Cream,1,6.2,0,6.2,In-store
+1868,2025-08-22,Groceries,Milk 1L,2,1.6,0,3.2,Online
+1869,2025-08-03,Electronics,Power Bank,2,24.99,0,49.98,In-store
+1870,2025-08-16,Groceries,Coffee 250g,1,6.4,0,6.4,In-store
+1871,2025-08-14,Groceries,Coffee 250g,1,6.4,0,6.4,Online
+1872,2025-08-13,Groceries,Olive Oil 1L,1,11.5,0,11.5,In-store
+1873,2025-08-08,Groceries,Milk 1L,4,1.6,0,6.4,In-store
+1874,2025-08-04,Home & Kitchen,Water Bottle,2,9.25,0,18.5,In-store
+1875,2025-08-21,Electronics,Phone Case,1,14.5,0,14.5,In-store
+1876,2025-08-15,Groceries,Pasta 500g,2,1.85,15,3.15,In-store
+1877,2025-08-25,Electronics,USB-C Cable,1,9.99,0,9.99,Online
+1878,2025-08-05,Groceries,Rice 5kg,1,8.99,0,8.99,Online
+1879,2025-08-10,Home & Kitchen,Non-stick Pan,1,22.99,5,21.84,In-store
+1880,2025-08-18,Groceries,Olive Oil 1L,2,11.5,0,23.0,In-store
+1881,2025-08-23,Groceries,Coffee 250g,2,6.4,15,10.88,Online
+1882,2025-08-09,Groceries,Milk 1L,3,1.6,0,4.8,In-store
+1883,2025-08-01,Groceries,Milk 1L,1,1.6,0,1.6,In-store
+1884,2025-08-28,Clothing,Hoodie,3,29.99,0,89.97,Online
+1885,2025-08-11,Electronics,Power Bank,1,24.99,5,23.74,In-store
+1886,2025-08-15,Clothing,T-Shirt,1,12.99,0,12.99,In-store
+1887,2025-08-11,Home & Kitchen,Non-stick Pan,1,22.99,0,22.99,In-store
+1888,2025-08-21,Home & Kitchen,Non-stick Pan,1,22.99,0,22.99,In-store
+1889,2025-08-09,Personal Care,Soap Pack,1,4.8,0,4.8,Online
+1890,2025-08-08,Personal Care,Shampoo,4,5.99,10,21.56,In-store
+1891,2025-08-22,Personal Care,Sunscreen SPF50,1,12.75,0,12.75,In-store
+1892,2025-08-14,Clothing,Jeans,1,34.5,0,34.5,Online
+1893,2025-08-21,Personal Care,Toothpaste,1,3.4,0,3.4,In-store
+1894,2025-08-23,Clothing,Jeans,3,34.5,0,103.5,Online
+1895,2025-08-05,Personal Care,Hand Cream,4,6.2,15,21.08,In-store
+1896,2025-08-24,Clothing,Jeans,1,34.5,0,34.5,In-store
+1897,2025-09-14,Home & Kitchen,Storage Box,2,7.5,5,14.25,Online
+1898,2025-09-05,Groceries,Pasta 500g,1,1.85,0,1.85,In-store
+1899,2025-09-20,Home & Kitchen,Cutlery Set,2,19.5,0,39.0,In-store
+1900,2025-09-16,Groceries,Rice 5kg,1,8.99,0,8.99,In-store
+1901,2025-09-28,Home & Kitchen,Towel Set,2,15.99,0,31.98,In-store
+1902,2025-09-25,Electronics,USB-C Cable,1,9.99,0,9.99,Online
+1903,2025-09-07,Personal Care,Hand Cream,1,6.2,0,6.2,Online
+1904,2025-09-11,Groceries,Coffee 250g,3,6.4,0,19.2,Online
+1905,2025-09-24,Personal Care,Hand Cream,1,6.2,0,6.2,Online
+1906,2025-09-20,Home & Kitchen,Towel Set,2,15.99,5,30.38,In-store
+1907,2025-09-27,Clothing,T-Shirt,1,12.99,0,12.99,Online
+1908,2025-09-24,Personal Care,Sunscreen SPF50,1,12.75,0,12.75,In-store
+1909,2025-09-10,Electronics,Wireless Earbuds,1,34.99,0,34.99,Online
+1910,2025-09-02,Groceries,Olive Oil 1L,1,11.5,0,11.5,Online
+1911,2025-09-24,Personal Care,Hand Cream,2,6.2,0,12.4,In-store
+1912,2025-09-05,Groceries,Milk 1L,3,1.6,0,4.8,In-store
+1913,2025-09-23,Groceries,Rice 5kg,1,8.99,0,8.99,Online
+1914,2025-09-23,Personal Care,Shampoo,1,5.99,0,5.99,Online
+1915,2025-09-21,Home & Kitchen,Non-stick Pan,1,22.99,5,21.84,In-store
+1916,2025-09-20,Clothing,Sneakers,2,54.99,15,93.48,Online
+1917,2025-09-11,Electronics,Power Bank,1,24.99,0,24.99,In-store
+1918,2025-09-25,Clothing,Jeans,1,34.5,0,34.5,Online
+1919,2025-09-10,Electronics,Phone Case,2,14.5,15,24.65,In-store
+1920,2025-09-25,Groceries,Olive Oil 1L,4,11.5,0,46.0,In-store
+1921,2025-09-16,Electronics,Power Bank,1,24.99,0,24.99,In-store
+1922,2025-09-20,Clothing,Sneakers,1,54.99,0,54.99,In-store
+1923,2025-09-27,Groceries,Milk 1L,1,1.6,0,1.6,Online
+1924,2025-09-05,Groceries,Olive Oil 1L,1,11.5,0,11.5,Online
+1925,2025-09-02,Clothing,Cap,1,11.25,10,10.12,In-store
+1926,2025-09-23,Personal Care,Sunscreen SPF50,2,12.75,0,25.5,Online
+1927,2025-09-19,Clothing,Cap,1,11.25,0,11.25,In-store
+1928,2025-09-27,Groceries,Pasta 500g,1,1.85,10,1.67,In-store
+1929,2025-09-04,Electronics,LED Lamp,1,18.75,0,18.75,Online
+1930,2025-09-07,Groceries,Milk 1L,1,1.6,0,1.6,In-store
+1931,2025-09-23,Groceries,Milk 1L,4,1.6,0,6.4,In-store
+1932,2025-09-09,Home & Kitchen,Water Bottle,1,9.25,5,8.79,In-store
+1933,2025-09-16,Personal Care,Toothpaste,3,3.4,0,10.2,In-store
+1934,2025-09-08,Clothing,Sneakers,2,54.99,10,98.98,Online
+1935,2025-09-26,Personal Care,Shampoo,1,5.99,0,5.99,In-store
+1936,2025-09-11,Home & Kitchen,Cutlery Set,4,19.5,0,78.0,In-store
+1937,2025-09-10,Home & Kitchen,Storage Box,1,7.5,0,7.5,In-store
+1938,2025-09-01,Groceries,Pasta 500g,1,1.85,0,1.85,In-store
+1939,2025-09-01,Groceries,Coffee 250g,2,6.4,0,12.8,Online
+1940,2025-09-16,Groceries,Pasta 500g,3,1.85,0,5.55,Online
+1941,2025-09-28,Clothing,Sneakers,1,54.99,0,54.99,In-store
+1942,2025-09-17,Groceries,Coffee 250g,3,6.4,0,19.2,In-store
+1943,2025-09-19,Home & Kitchen,Water Bottle,2,9.25,0,18.5,Online
+1944,2025-09-27,Home & Kitchen,Water Bottle,1,9.25,0,9.25,In-store
+1945,2025-09-13,Personal Care,Soap Pack,3,4.8,0,14.4,In-store
+1946,2025-09-02,Groceries,Pasta 500g,2,1.85,0,3.7,In-store
+1947,2025-09-10,Groceries,Olive Oil 1L,1,11.5,5,10.92,In-store
+1948,2025-09-07,Groceries,Rice 5kg,1,8.99,0,8.99,Online
+1949,2025-09-05,Electronics,Wireless Earbuds,2,34.99,10,62.98,In-store
+1950,2025-09-25,Personal Care,Soap Pack,1,4.8,0,4.8,Online
+1951,2025-09-24,Home & Kitchen,Cutlery Set,2,19.5,0,39.0,In-store
+1952,2025-09-02,Electronics,LED Lamp,1,18.75,0,18.75,Online
+1953,2025-09-04,Clothing,T-Shirt,1,12.99,10,11.69,In-store
+1954,2025-09-21,Clothing,Hoodie,1,29.99,5,28.49,Online
+1955,2025-09-25,Groceries,Olive Oil 1L,1,11.5,0,11.5,In-store
+1956,2025-09-20,Groceries,Olive Oil 1L,1,11.5,0,11.5,In-store
+1957,2025-09-05,Groceries,Milk 1L,1,1.6,0,1.6,Online
+1958,2025-09-20,Home & Kitchen,Cutlery Set,1,19.5,0,19.5,Online
+1959,2025-09-22,Clothing,T-Shirt,1,12.99,0,12.99,In-store
+1960,2025-09-20,Electronics,Wireless Earbuds,1,34.99,0,34.99,Online
+1961,2025-09-27,Clothing,Sneakers,2,54.99,0,109.98,In-store
+1962,2025-09-25,Home & Kitchen,Cutlery Set,1,19.5,10,17.55,In-store
+1963,2025-09-21,Groceries,Coffee 250g,1,6.4,0,6.4,Online
+1964,2025-09-20,Electronics,USB-C Cable,4,9.99,0,39.96,In-store
+1965,2025-09-26,Electronics,USB-C Cable,2,9.99,0,19.98,Online
+1966,2025-09-12,Groceries,Coffee 250g,1,6.4,0,6.4,In-store
+1967,2025-09-05,Home & Kitchen,Water Bottle,2,9.25,0,18.5,In-store
+1968,2025-09-26,Electronics,Wireless Earbuds,1,34.99,0,34.99,In-store
+1969,2025-09-18,Electronics,LED Lamp,1,18.75,0,18.75,In-store
+1970,2025-09-19,Electronics,Wireless Earbuds,1,34.99,5,33.24,In-store
+1971,2025-09-08,Personal Care,Soap Pack,2,4.8,0,9.6,In-store
+1972,2025-09-20,Clothing,Cap,3,11.25,0,33.75,In-store
+1973,2025-09-03,Clothing,Sneakers,1,54.99,15,46.74,In-store
+1974,2025-09-16,Clothing,Cap,2,11.25,0,22.5,In-store
+1975,2025-09-25,Groceries,Olive Oil 1L,2,11.5,10,20.7,In-store
+1976,2025-09-10,Groceries,Olive Oil 1L,2,11.5,0,23.0,In-store
+1977,2025-09-10,Clothing,Jeans,1,34.5,10,31.05,In-store
+1978,2025-09-23,Personal Care,Toothpaste,3,3.4,10,9.18,Online
+1979,2025-09-17,Electronics,Wireless Earbuds,2,34.99,0,69.98,In-store
+1980,2025-09-02,Groceries,Pasta 500g,1,1.85,10,1.67,In-store
+1981,2025-09-01,Clothing,Hoodie,1,29.99,0,29.99,In-store
+1982,2025-09-13,Home & Kitchen,Towel Set,2,15.99,5,30.38,In-store
+1983,2025-09-13,Clothing,Jeans,1,34.5,0,34.5,Online
+1984,2025-09-22,Electronics,Power Bank,1,24.99,15,21.24,In-store
+1985,2025-09-22,Groceries,Rice 5kg,1,8.99,10,8.09,In-store
+1986,2025-09-28,Personal Care,Shampoo,1,5.99,5,5.69,In-store
+1987,2025-09-15,Home & Kitchen,Cutlery Set,3,19.5,0,58.5,In-store
+1988,2025-09-14,Clothing,Sneakers,1,54.99,0,54.99,In-store
+1989,2025-09-18,Clothing,Jeans,2,34.5,0,69.0,In-store
+1990,2025-09-04,Groceries,Rice 5kg,2,8.99,5,17.08,In-store
+1991,2025-09-28,Personal Care,Shampoo,1,5.99,5,5.69,Online
+1992,2025-09-20,Home & Kitchen,Towel Set,1,15.99,0,15.99,In-store
+1993,2025-09-19,Electronics,Wireless Earbuds,2,34.99,0,69.98,In-store
+1994,2025-09-15,Groceries,Pasta 500g,1,1.85,0,1.85,In-store
+1995,2025-09-26,Electronics,Phone Case,1,14.5,15,12.32,In-store
+1996,2025-09-19,Groceries,Milk 1L,2,1.6,5,3.04,In-store
+1997,2025-09-10,Clothing,Cap,1,11.25,0,11.25,Online
+1998,2025-09-03,Clothing,Hoodie,1,29.99,0,29.99,Online
+1999,2025-09-09,Groceries,Olive Oil 1L,2,11.5,0,23.0,In-store
+2000,2025-09-22,Groceries,Olive Oil 1L,3,11.5,5,32.77,In-store
+2001,2025-09-06,Home & Kitchen,Water Bottle,2,9.25,0,18.5,Online
+2002,2025-09-20,Personal Care,Toothpaste,4,3.4,15,11.56,Online
+2003,2025-09-13,Groceries,Coffee 250g,2,6.4,0,12.8,In-store
+2004,2025-09-12,Electronics,USB-C Cable,1,9.99,5,9.49,In-store
+2005,2025-09-16,Groceries,Rice 5kg,1,8.99,0,8.99,In-store
+2006,2025-09-13,Home & Kitchen,Cutlery Set,1,19.5,0,19.5,In-store
+2007,2025-09-15,Groceries,Coffee 250g,1,6.4,10,5.76,In-store
+2008,2025-09-18,Groceries,Milk 1L,2,1.6,0,3.2,In-store
+2009,2025-09-09,Personal Care,Hand Cream,2,6.2,0,12.4,In-store
+2010,2025-09-15,Groceries,Rice 5kg,1,8.99,0,8.99,Online
+2011,2025-09-22,Home & Kitchen,Cutlery Set,2,19.5,0,39.0,Online
+2012,2025-09-03,Groceries,Milk 1L,1,1.6,0,1.6,In-store
+2013,2025-09-24,Groceries,Rice 5kg,2,8.99,0,17.98,In-store
+2014,2025-09-20,Groceries,Rice 5kg,2,8.99,0,17.98,In-store
+2015,2025-09-04,Home & Kitchen,Cutlery Set,2,19.5,5,37.05,In-store
+2016,2025-09-19,Clothing,Sneakers,2,54.99,10,98.98,Online
+2017,2025-09-15,Groceries,Rice 5kg,2,8.99,0,17.98,In-store
+2018,2025-09-14,Groceries,Coffee 250g,3,6.4,0,19.2,Online
+2019,2025-09-09,Clothing,Hoodie,1,29.99,5,28.49,Online
+2020,2025-09-27,Electronics,Phone Case,4,14.5,0,58.0,In-store
+2021,2025-09-13,Electronics,Power Bank,4,24.99,0,99.96,In-store
+2022,2025-09-20,Electronics,USB-C Cable,1,9.99,0,9.99,In-store
+2023,2025-09-19,Personal Care,Toothpaste,1,3.4,0,3.4,Online
+2024,2025-09-21,Home & Kitchen,Non-stick Pan,3,22.99,0,68.97,In-store
+2025,2025-09-13,Groceries,Coffee 250g,1,6.4,5,6.08,In-store
+2026,2025-09-24,Electronics,Power Bank,1,24.99,0,24.99,Online
+2027,2025-09-23,Home & Kitchen,Cutlery Set,1,19.5,0,19.5,Online
+2028,2025-09-11,Electronics,LED Lamp,1,18.75,15,15.94,Online
+2029,2025-09-11,Electronics,Wireless Earbuds,1,34.99,10,31.49,In-store
+2030,2025-10-02,Home & Kitchen,Water Bottle,2,9.25,0,18.5,Online
+2031,2025-10-21,Clothing,Hoodie,2,29.99,10,53.98,Online
+2032,2025-10-07,Electronics,Power Bank,2,24.99,0,49.98,In-store
+2033,2025-10-18,Personal Care,Sunscreen SPF50,1,12.75,0,12.75,In-store
+2034,2025-10-11,Electronics,Power Bank,4,24.99,0,99.96,In-store
+2035,2025-10-21,Home & Kitchen,Non-stick Pan,1,22.99,0,22.99,In-store
+2036,2025-10-03,Electronics,LED Lamp,1,18.75,0,18.75,In-store
+2037,2025-10-02,Groceries,Rice 5kg,1,8.99,10,8.09,In-store
+2038,2025-10-10,Clothing,T-Shirt,1,12.99,0,12.99,Online
+2039,2025-10-27,Groceries,Milk 1L,1,1.6,0,1.6,Online
+2040,2025-10-26,Groceries,Milk 1L,2,1.6,0,3.2,In-store
+2041,2025-10-19,Groceries,Coffee 250g,1,6.4,15,5.44,In-store
+2042,2025-10-11,Groceries,Olive Oil 1L,2,11.5,0,23.0,In-store
+2043,2025-10-06,Groceries,Coffee 250g,1,6.4,0,6.4,In-store
+2044,2025-10-21,Personal Care,Shampoo,1,5.99,5,5.69,In-store
+2045,2025-10-01,Home & Kitchen,Non-stick Pan,3,22.99,0,68.97,In-store
+2046,2025-10-26,Groceries,Milk 1L,3,1.6,0,4.8,Online
+2047,2025-10-17,Electronics,USB-C Cable,1,9.99,0,9.99,In-store
+2048,2025-10-06,Groceries,Olive Oil 1L,2,11.5,0,23.0,Online
+2049,2025-10-12,Clothing,T-Shirt,2,12.99,5,24.68,In-store
+2050,2025-10-04,Clothing,Jeans,1,34.5,0,34.5,In-store
+2051,2025-10-21,Personal Care,Soap Pack,1,4.8,0,4.8,In-store
+2052,2025-10-28,Groceries,Olive Oil 1L,1,11.5,0,11.5,Online
+2053,2025-10-02,Electronics,USB-C Cable,1,9.99,10,8.99,In-store
+2054,2025-10-25,Groceries,Coffee 250g,1,6.4,0,6.4,In-store
+2055,2025-10-26,Groceries,Rice 5kg,3,8.99,0,26.97,In-store
+2056,2025-10-19,Electronics,Wireless Earbuds,3,34.99,5,99.72,In-store
+2057,2025-10-08,Electronics,Phone Case,1,14.5,0,14.5,In-store
+2058,2025-10-16,Home & Kitchen,Storage Box,1,7.5,0,7.5,In-store
+2059,2025-10-15,Groceries,Coffee 250g,1,6.4,10,5.76,In-store
+2060,2025-10-09,Electronics,Power Bank,2,24.99,0,49.98,In-store
+2061,2025-10-28,Groceries,Milk 1L,1,1.6,0,1.6,In-store
+2062,2025-10-06,Electronics,Phone Case,1,14.5,0,14.5,Online
+2063,2025-10-18,Clothing,Cap,3,11.25,0,33.75,Online
+2064,2025-10-19,Groceries,Milk 1L,1,1.6,15,1.36,In-store
+2065,2025-10-08,Electronics,Wireless Earbuds,2,34.99,5,66.48,In-store
+2066,2025-10-05,Electronics,USB-C Cable,3,9.99,0,29.97,Online
+2067,2025-10-16,Personal Care,Hand Cream,4,6.2,0,24.8,Online
+2068,2025-10-26,Electronics,Power Bank,1,24.99,0,24.99,Online
+2069,2025-10-01,Groceries,Coffee 250g,1,6.4,0,6.4,Online
+2070,2025-10-21,Electronics,USB-C Cable,1,9.99,0,9.99,Online
+2071,2025-10-19,Groceries,Pasta 500g,1,1.85,0,1.85,Online
+2072,2025-10-23,Groceries,Coffee 250g,1,6.4,0,6.4,In-store
+2073,2025-10-01,Home & Kitchen,Water Bottle,2,9.25,5,17.57,Online
+2074,2025-10-25,Groceries,Pasta 500g,1,1.85,0,1.85,In-store
+2075,2025-10-22,Personal Care,Soap Pack,2,4.8,0,9.6,In-store
+2076,2025-10-12,Personal Care,Shampoo,1,5.99,10,5.39,Online
+2077,2025-10-12,Groceries,Pasta 500g,1,1.85,0,1.85,In-store
+2078,2025-10-05,Clothing,T-Shirt,2,12.99,5,24.68,Online
+2079,2025-10-25,Groceries,Rice 5kg,2,8.99,5,17.08,In-store
+2080,2025-10-11,Personal Care,Sunscreen SPF50,2,12.75,5,24.22,In-store
+2081,2025-10-12,Groceries,Coffee 250g,1,6.4,0,6.4,In-store
+2082,2025-10-27,Electronics,Wireless Earbuds,1,34.99,0,34.99,In-store
+2083,2025-10-23,Groceries,Milk 1L,1,1.6,0,1.6,Online
+2084,2025-10-03,Personal Care,Shampoo,1,5.99,10,5.39,In-store
+2085,2025-10-06,Personal Care,Toothpaste,4,3.4,0,13.6,In-store
+2086,2025-10-21,Home & Kitchen,Towel Set,1,15.99,0,15.99,In-store
+2087,2025-10-14,Electronics,LED Lamp,3,18.75,0,56.25,In-store
+2088,2025-10-26,Clothing,Hoodie,1,29.99,0,29.99,In-store
+2089,2025-10-21,Personal Care,Toothpaste,1,3.4,0,3.4,Online
+2090,2025-10-10,Electronics,LED Lamp,3,18.75,0,56.25,In-store
+2091,2025-10-16,Personal Care,Toothpaste,1,3.4,0,3.4,In-store
+2092,2025-10-06,Groceries,Rice 5kg,1,8.99,0,8.99,In-store
+2093,2025-10-27,Groceries,Milk 1L,1,1.6,15,1.36,Online
+2094,2025-10-11,Personal Care,Sunscreen SPF50,1,12.75,0,12.75,In-store
+2095,2025-10-02,Electronics,Phone Case,1,14.5,0,14.5,In-store
+2096,2025-10-06,Personal Care,Sunscreen SPF50,1,12.75,0,12.75,In-store
+2097,2025-10-05,Groceries,Rice 5kg,1,8.99,0,8.99,Online
+2098,2025-10-17,Personal Care,Sunscreen SPF50,1,12.75,5,12.11,In-store
+2099,2025-10-25,Home & Kitchen,Towel Set,3,15.99,15,40.77,Online
+2100,2025-10-15,Clothing,Jeans,2,34.5,5,65.55,In-store
+2101,2025-10-18,Groceries,Coffee 250g,3,6.4,0,19.2,In-store
+2102,2025-10-03,Groceries,Milk 1L,3,1.6,0,4.8,In-store
+2103,2025-10-25,Clothing,Jeans,2,34.5,0,69.0,In-store
+2104,2025-10-03,Groceries,Milk 1L,3,1.6,0,4.8,Online
+2105,2025-10-02,Electronics,Power Bank,1,24.99,0,24.99,Online
+2106,2025-10-13,Electronics,USB-C Cable,2,9.99,0,19.98,In-store
+2107,2025-10-18,Groceries,Pasta 500g,1,1.85,0,1.85,In-store
+2108,2025-10-15,Home & Kitchen,Towel Set,2,15.99,0,31.98,In-store
+2109,2025-10-27,Home & Kitchen,Towel Set,2,15.99,0,31.98,In-store
+2110,2025-10-17,Groceries,Olive Oil 1L,1,11.5,15,9.78,Online
+2111,2025-10-14,Groceries,Milk 1L,2,1.6,0,3.2,In-store
+2112,2025-10-25,Groceries,Olive Oil 1L,2,11.5,5,21.85,Online
+2113,2025-10-27,Groceries,Coffee 250g,1,6.4,0,6.4,Online
+2114,2025-10-08,Home & Kitchen,Water Bottle,1,9.25,5,8.79,In-store
+2115,2025-10-21,Groceries,Pasta 500g,1,1.85,0,1.85,In-store
+2116,2025-10-23,Clothing,Hoodie,1,29.99,0,29.99,In-store
+2117,2025-10-20,Groceries,Pasta 500g,1,1.85,15,1.57,Online
+2118,2025-10-22,Clothing,Cap,1,11.25,0,11.25,In-store
+2119,2025-10-01,Home & Kitchen,Non-stick Pan,1,22.99,5,21.84,Online
+2120,2025-10-23,Groceries,Rice 5kg,1,8.99,0,8.99,In-store
+2121,2025-10-12,Groceries,Pasta 500g,1,1.85,0,1.85,In-store
+2122,2025-10-06,Groceries,Rice 5kg,1,8.99,5,8.54,Online
+2123,2025-10-27,Clothing,Jeans,1,34.5,10,31.05,Online
+2124,2025-10-04,Home & Kitchen,Water Bottle,2,9.25,0,18.5,In-store
+2125,2025-10-12,Electronics,USB-C Cable,1,9.99,0,9.99,Online
+2126,2025-10-08,Electronics,USB-C Cable,1,9.99,0,9.99,Online
+2127,2025-10-17,Home & Kitchen,Cutlery Set,2,19.5,5,37.05,Online
+2128,2025-10-04,Home & Kitchen,Non-stick Pan,1,22.99,10,20.69,Online
+2129,2025-10-05,Personal Care,Hand Cream,1,6.2,0,6.2,Online
+2130,2025-10-06,Personal Care,Soap Pack,1,4.8,15,4.08,Online
+2131,2025-10-05,Groceries,Rice 5kg,1,8.99,10,8.09,Online
+2132,2025-10-23,Groceries,Olive Oil 1L,1,11.5,0,11.5,Online
+2133,2025-10-02,Groceries,Rice 5kg,2,8.99,5,17.08,In-store
+2134,2025-10-09,Groceries,Milk 1L,2,1.6,0,3.2,In-store
+2135,2025-10-20,Groceries,Rice 5kg,2,8.99,5,17.08,In-store
+2136,2025-10-05,Personal Care,Sunscreen SPF50,2,12.75,0,25.5,Online
+2137,2025-10-17,Personal Care,Soap Pack,1,4.8,0,4.8,Online
+2138,2025-10-19,Clothing,Cap,2,11.25,0,22.5,Online
+2139,2025-10-25,Clothing,Jeans,4,34.5,0,138.0,In-store
+2140,2025-10-28,Personal Care,Shampoo,3,5.99,10,16.17,Online
+2141,2025-10-04,Electronics,LED Lamp,1,18.75,0,18.75,In-store
+2142,2025-10-14,Electronics,Power Bank,1,24.99,0,24.99,In-store
+2143,2025-10-16,Personal Care,Shampoo,1,5.99,0,5.99,Online
+2144,2025-10-16,Home & Kitchen,Cutlery Set,2,19.5,0,39.0,In-store
+2145,2025-10-27,Groceries,Milk 1L,2,1.6,0,3.2,In-store
+2146,2025-10-28,Clothing,Hoodie,4,29.99,0,119.96,In-store
+2147,2025-10-01,Home & Kitchen,Towel Set,3,15.99,0,47.97,Online
+2148,2025-10-22,Electronics,Wireless Earbuds,1,34.99,0,34.99,In-store
+2149,2025-10-24,Groceries,Coffee 250g,2,6.4,15,10.88,Online
+2150,2025-10-07,Personal Care,Shampoo,1,5.99,0,5.99,In-store
+2151,2025-10-16,Personal Care,Shampoo,1,5.99,0,5.99,In-store
+2152,2025-10-26,Home & Kitchen,Cutlery Set,2,19.5,5,37.05,In-store
+2153,2025-10-16,Electronics,Power Bank,2,24.99,15,42.48,In-store
+2154,2025-10-16,Groceries,Coffee 250g,1,6.4,0,6.4,In-store
+2155,2025-10-03,Personal Care,Shampoo,1,5.99,0,5.99,In-store
+2156,2025-10-05,Groceries,Olive Oil 1L,1,11.5,0,11.5,In-store
+2157,2025-10-16,Clothing,T-Shirt,2,12.99,0,25.98,Online
+2158,2025-10-11,Groceries,Coffee 250g,1,6.4,0,6.4,Online
+2159,2025-10-14,Clothing,T-Shirt,4,12.99,0,51.96,Online
+2160,2025-10-15,Groceries,Coffee 250g,1,6.4,0,6.4,In-store
+2161,2025-10-14,Groceries,Pasta 500g,3,1.85,0,5.55,In-store
+2162,2025-10-16,Home & Kitchen,Towel Set,2,15.99,0,31.98,In-store
+2163,2025-10-06,Clothing,Cap,1,11.25,0,11.25,In-store
+2164,2025-10-22,Electronics,Power Bank,2,24.99,0,49.98,In-store
+2165,2025-10-05,Personal Care,Toothpaste,1,3.4,0,3.4,Online
+2166,2025-10-11,Electronics,LED Lamp,1,18.75,10,16.88,In-store
+2167,2025-10-08,Electronics,Phone Case,1,14.5,0,14.5,In-store
+2168,2025-10-28,Clothing,Cap,1,11.25,0,11.25,In-store
+2169,2025-10-22,Groceries,Rice 5kg,1,8.99,0,8.99,Online
+2170,2025-10-19,Clothing,Sneakers,1,54.99,0,54.99,In-store
+2171,2025-11-16,Electronics,Power Bank,1,24.99,0,24.99,In-store
+2172,2025-11-22,Clothing,Hoodie,1,29.99,5,28.49,In-store
+2173,2025-11-21,Clothing,Hoodie,4,29.99,0,119.96,Online
+2174,2025-11-10,Home & Kitchen,Cutlery Set,1,19.5,0,19.5,Online
+2175,2025-11-23,Electronics,USB-C Cable,2,9.99,15,16.98,Online
+2176,2025-11-17,Groceries,Pasta 500g,1,1.85,0,1.85,In-store
+2177,2025-11-26,Groceries,Rice 5kg,2,8.99,0,17.98,In-store
+2178,2025-11-20,Clothing,Hoodie,1,29.99,0,29.99,In-store
+2179,2025-11-23,Clothing,Cap,1,11.25,0,11.25,In-store
+2180,2025-11-24,Groceries,Coffee 250g,1,6.4,15,5.44,Online
+2181,2025-11-14,Groceries,Milk 1L,2,1.6,10,2.88,Online
+2182,2025-11-05,Home & Kitchen,Non-stick Pan,1,22.99,0,22.99,In-store
+2183,2025-11-28,Home & Kitchen,Water Bottle,3,9.25,0,27.75,Online
+2184,2025-11-10,Groceries,Olive Oil 1L,3,11.5,0,34.5,In-store
+2185,2025-11-05,Groceries,Milk 1L,1,1.6,0,1.6,In-store
+2186,2025-11-14,Groceries,Pasta 500g,1,1.85,0,1.85,In-store
+2187,2025-11-09,Personal Care,Sunscreen SPF50,1,12.75,0,12.75,Online
+2188,2025-11-24,Groceries,Milk 1L,1,1.6,10,1.44,In-store
+2189,2025-11-03,Groceries,Rice 5kg,1,8.99,0,8.99,Online
+2190,2025-11-13,Electronics,Phone Case,2,14.5,10,26.1,Online
+2191,2025-11-17,Home & Kitchen,Storage Box,1,7.5,0,7.5,Online
+2192,2025-11-09,Clothing,Cap,4,11.25,10,40.5,In-store
+2193,2025-11-11,Groceries,Milk 1L,1,1.6,5,1.52,Online
+2194,2025-11-04,Home & Kitchen,Storage Box,3,7.5,0,22.5,In-store
+2195,2025-11-02,Personal Care,Hand Cream,1,6.2,10,5.58,In-store
+2196,2025-11-22,Electronics,Wireless Earbuds,1,34.99,0,34.99,In-store
+2197,2025-11-27,Groceries,Olive Oil 1L,1,11.5,5,10.92,In-store
+2198,2025-11-26,Clothing,Cap,1,11.25,5,10.69,Online
+2199,2025-11-21,Home & Kitchen,Storage Box,1,7.5,0,7.5,Online
+2200,2025-11-15,Electronics,Wireless Earbuds,1,34.99,0,34.99,In-store
+2201,2025-11-10,Personal Care,Hand Cream,3,6.2,10,16.74,In-store
+2202,2025-11-06,Home & Kitchen,Storage Box,1,7.5,10,6.75,Online
+2203,2025-11-03,Clothing,Sneakers,2,54.99,0,109.98,Online
+2204,2025-11-11,Personal Care,Hand Cream,2,6.2,10,11.16,Online
+2205,2025-11-17,Personal Care,Shampoo,2,5.99,0,11.98,In-store
+2206,2025-11-01,Electronics,LED Lamp,2,18.75,0,37.5,Online
+2207,2025-11-05,Clothing,Jeans,2,34.5,5,65.55,In-store
+2208,2025-11-06,Groceries,Pasta 500g,1,1.85,0,1.85,In-store
+2209,2025-11-26,Home & Kitchen,Storage Box,3,7.5,0,22.5,Online
+2210,2025-11-27,Electronics,USB-C Cable,1,9.99,0,9.99,In-store
+2211,2025-11-13,Groceries,Rice 5kg,1,8.99,0,8.99,Online
+2212,2025-11-18,Personal Care,Sunscreen SPF50,1,12.75,0,12.75,In-store
+2213,2025-11-23,Clothing,T-Shirt,4,12.99,0,51.96,Online
+2214,2025-11-03,Groceries,Milk 1L,1,1.6,0,1.6,Online
+2215,2025-11-14,Groceries,Milk 1L,1,1.6,5,1.52,Online
+2216,2025-11-07,Personal Care,Hand Cream,1,6.2,5,5.89,Online
+2217,2025-11-05,Home & Kitchen,Water Bottle,1,9.25,0,9.25,In-store
+2218,2025-11-22,Groceries,Olive Oil 1L,4,11.5,0,46.0,In-store
+2219,2025-11-08,Groceries,Olive Oil 1L,1,11.5,15,9.78,In-store
+2220,2025-11-03,Personal Care,Toothpaste,2,3.4,0,6.8,In-store
+2221,2025-11-07,Groceries,Pasta 500g,4,1.85,0,7.4,Online
+2222,2025-11-02,Home & Kitchen,Cutlery Set,1,19.5,0,19.5,In-store
+2223,2025-11-22,Personal Care,Hand Cream,3,6.2,15,15.81,Online
+2224,2025-11-13,Clothing,T-Shirt,1,12.99,0,12.99,In-store
+2225,2025-11-02,Electronics,Phone Case,1,14.5,10,13.05,In-store
+2226,2025-11-15,Groceries,Milk 1L,1,1.6,0,1.6,In-store
+2227,2025-11-11,Groceries,Milk 1L,1,1.6,0,1.6,In-store
+2228,2025-11-10,Groceries,Pasta 500g,2,1.85,10,3.33,Online
+2229,2025-11-06,Groceries,Pasta 500g,1,1.85,0,1.85,In-store
+2230,2025-11-21,Personal Care,Sunscreen SPF50,2,12.75,10,22.95,Online
+2231,2025-11-16,Groceries,Olive Oil 1L,1,11.5,0,11.5,In-store
+2232,2025-11-16,Home & Kitchen,Towel Set,1,15.99,10,14.39,In-store
+2233,2025-11-28,Electronics,LED Lamp,1,18.75,0,18.75,Online
+2234,2025-11-06,Groceries,Pasta 500g,1,1.85,10,1.67,Online
+2235,2025-11-07,Home & Kitchen,Water Bottle,2,9.25,0,18.5,In-store
+2236,2025-11-03,Personal Care,Soap Pack,2,4.8,0,9.6,In-store
+2237,2025-11-22,Electronics,Wireless Earbuds,3,34.99,0,104.97,Online
+2238,2025-11-27,Groceries,Pasta 500g,2,1.85,15,3.15,In-store
+2239,2025-11-15,Groceries,Coffee 250g,3,6.4,0,19.2,In-store
+2240,2025-11-20,Groceries,Rice 5kg,1,8.99,0,8.99,Online
+2241,2025-11-26,Groceries,Milk 1L,1,1.6,10,1.44,In-store
+2242,2025-11-20,Groceries,Rice 5kg,2,8.99,0,17.98,In-store
+2243,2025-11-13,Electronics,USB-C Cable,1,9.99,5,9.49,In-store
+2244,2025-11-21,Personal Care,Sunscreen SPF50,1,12.75,0,12.75,Online
+2245,2025-11-24,Clothing,T-Shirt,1,12.99,5,12.34,Online
+2246,2025-11-27,Groceries,Milk 1L,1,1.6,0,1.6,In-store
+2247,2025-11-19,Groceries,Coffee 250g,3,6.4,0,19.2,In-store
+2248,2025-11-14,Groceries,Coffee 250g,2,6.4,0,12.8,In-store
+2249,2025-11-08,Groceries,Milk 1L,1,1.6,0,1.6,In-store
+2250,2025-11-03,Home & Kitchen,Towel Set,1,15.99,0,15.99,In-store
+2251,2025-11-22,Electronics,Power Bank,1,24.99,15,21.24,Online
+2252,2025-11-18,Home & Kitchen,Cutlery Set,1,19.5,0,19.5,In-store
+2253,2025-11-15,Groceries,Rice 5kg,1,8.99,0,8.99,In-store
+2254,2025-11-25,Clothing,Hoodie,1,29.99,0,29.99,In-store
+2255,2025-11-13,Groceries,Coffee 250g,1,6.4,0,6.4,In-store
+2256,2025-11-25,Electronics,Phone Case,1,14.5,5,13.77,In-store
+2257,2025-11-26,Clothing,Hoodie,1,29.99,10,26.99,In-store
+2258,2025-11-14,Groceries,Milk 1L,1,1.6,0,1.6,In-store
+2259,2025-11-15,Groceries,Rice 5kg,1,8.99,0,8.99,Online
+2260,2025-11-27,Personal Care,Soap Pack,2,4.8,0,9.6,Online
+2261,2025-11-05,Electronics,Power Bank,2,24.99,0,49.98,In-store
+2262,2025-11-01,Groceries,Rice 5kg,2,8.99,0,17.98,In-store
+2263,2025-11-26,Clothing,Jeans,1,34.5,0,34.5,In-store
+2264,2025-11-04,Groceries,Coffee 250g,1,6.4,0,6.4,In-store
+2265,2025-11-28,Groceries,Coffee 250g,4,6.4,0,25.6,In-store
+2266,2025-11-02,Groceries,Pasta 500g,2,1.85,5,3.52,In-store
+2267,2025-11-24,Groceries,Coffee 250g,4,6.4,5,24.32,In-store
+2268,2025-11-17,Home & Kitchen,Water Bottle,1,9.25,0,9.25,In-store
+2269,2025-11-01,Clothing,Sneakers,1,54.99,0,54.99,In-store
+2270,2025-11-16,Groceries,Rice 5kg,1,8.99,0,8.99,In-store
+2271,2025-11-06,Clothing,Hoodie,1,29.99,0,29.99,In-store
+2272,2025-11-19,Groceries,Pasta 500g,1,1.85,0,1.85,Online
+2273,2025-11-15,Groceries,Milk 1L,3,1.6,5,4.56,In-store
+2274,2025-11-22,Groceries,Coffee 250g,4,6.4,5,24.32,In-store
+2275,2025-11-20,Electronics,Power Bank,2,24.99,5,47.48,In-store
+2276,2025-11-07,Home & Kitchen,Non-stick Pan,2,22.99,0,45.98,In-store
+2277,2025-11-08,Electronics,Power Bank,4,24.99,0,99.96,In-store
+2278,2025-11-22,Groceries,Rice 5kg,1,8.99,0,8.99,In-store
+2279,2025-11-14,Home & Kitchen,Cutlery Set,1,19.5,0,19.5,In-store
+2280,2025-11-11,Groceries,Milk 1L,1,1.6,0,1.6,Online
+2281,2025-11-23,Home & Kitchen,Cutlery Set,1,19.5,0,19.5,Online
+2282,2025-11-15,Clothing,T-Shirt,2,12.99,10,23.38,Online
+2283,2025-11-20,Personal Care,Shampoo,4,5.99,5,22.76,Online
+2284,2025-11-21,Personal Care,Soap Pack,1,4.8,0,4.8,In-store
+2285,2025-11-15,Groceries,Pasta 500g,1,1.85,0,1.85,Online
+2286,2025-11-27,Electronics,Wireless Earbuds,1,34.99,0,34.99,In-store
+2287,2025-11-01,Home & Kitchen,Towel Set,4,15.99,5,60.76,In-store
+2288,2025-11-09,Home & Kitchen,Water Bottle,1,9.25,0,9.25,In-store
+2289,2025-11-25,Home & Kitchen,Water Bottle,2,9.25,0,18.5,Online
+2290,2025-11-14,Electronics,USB-C Cable,1,9.99,0,9.99,Online
+2291,2025-11-01,Personal Care,Soap Pack,2,4.8,0,9.6,In-store
+2292,2025-11-11,Home & Kitchen,Cutlery Set,4,19.5,0,78.0,In-store
+2293,2025-11-22,Home & Kitchen,Towel Set,1,15.99,5,15.19,Online
+2294,2025-11-23,Groceries,Milk 1L,1,1.6,0,1.6,Online
+2295,2025-11-23,Personal Care,Toothpaste,1,3.4,10,3.06,In-store
+2296,2025-11-09,Groceries,Pasta 500g,3,1.85,0,5.55,Online
+2297,2025-11-07,Clothing,Jeans,2,34.5,0,69.0,Online
+2298,2025-11-26,Clothing,Cap,2,11.25,0,22.5,Online
+2299,2025-11-18,Electronics,USB-C Cable,3,9.99,0,29.97,In-store
+2300,2025-11-07,Home & Kitchen,Storage Box,1,7.5,0,7.5,In-store
+2301,2025-11-01,Clothing,Cap,1,11.25,0,11.25,In-store
+2302,2025-11-10,Home & Kitchen,Cutlery Set,1,19.5,5,18.52,Online
+2303,2025-11-09,Personal Care,Shampoo,2,5.99,5,11.38,In-store
+2304,2025-11-15,Electronics,Wireless Earbuds,2,34.99,10,62.98,In-store
+2305,2025-11-24,Home & Kitchen,Towel Set,1,15.99,0,15.99,Online
+2306,2025-11-10,Clothing,Cap,3,11.25,0,33.75,In-store
+2307,2025-11-17,Home & Kitchen,Cutlery Set,2,19.5,5,37.05,Online
+2308,2025-11-12,Groceries,Milk 1L,2,1.6,5,3.04,In-store
+2309,2025-11-02,Groceries,Coffee 250g,2,6.4,0,12.8,In-store
+2310,2025-11-17,Groceries,Olive Oil 1L,1,11.5,0,11.5,In-store
+2311,2025-11-21,Clothing,Sneakers,3,54.99,0,164.97,In-store
+2312,2025-11-06,Electronics,Power Bank,2,24.99,0,49.98,In-store
+2313,2025-11-28,Groceries,Coffee 250g,1,6.4,5,6.08,In-store
+2314,2025-11-18,Home & Kitchen,Towel Set,1,15.99,5,15.19,In-store
+2315,2025-11-12,Personal Care,Soap Pack,3,4.8,0,14.4,In-store
+2316,2025-11-12,Groceries,Olive Oil 1L,1,11.5,0,11.5,In-store
+2317,2025-11-02,Electronics,USB-C Cable,1,9.99,0,9.99,Online
+2318,2025-11-16,Groceries,Pasta 500g,1,1.85,5,1.76,In-store
+2319,2025-11-19,Clothing,T-Shirt,3,12.99,0,38.97,In-store
+2320,2025-11-24,Electronics,Phone Case,2,14.5,0,29.0,Online
+2321,2025-11-15,Groceries,Olive Oil 1L,1,11.5,0,11.5,In-store
+2322,2025-11-20,Groceries,Pasta 500g,1,1.85,0,1.85,In-store
+2323,2025-11-22,Groceries,Coffee 250g,1,6.4,0,6.4,Online
+2324,2025-11-19,Home & Kitchen,Non-stick Pan,3,22.99,5,65.52,In-store
+2325,2025-11-18,Home & Kitchen,Water Bottle,2,9.25,0,18.5,In-store
+2326,2025-11-19,Personal Care,Soap Pack,2,4.8,0,9.6,In-store
+2327,2025-11-18,Home & Kitchen,Cutlery Set,3,19.5,0,58.5,In-store
+2328,2025-11-19,Groceries,Olive Oil 1L,1,11.5,5,10.92,In-store
+2329,2025-11-16,Home & Kitchen,Cutlery Set,1,19.5,0,19.5,Online
+2330,2025-11-17,Groceries,Coffee 250g,1,6.4,0,6.4,In-store
+2331,2025-11-10,Groceries,Rice 5kg,4,8.99,0,35.96,In-store
+2332,2025-11-22,Groceries,Rice 5kg,1,8.99,15,7.64,In-store
+2333,2025-11-10,Clothing,Hoodie,1,29.99,5,28.49,In-store
+2334,2025-11-27,Groceries,Coffee 250g,3,6.4,0,19.2,Online
+2335,2025-11-16,Groceries,Olive Oil 1L,2,11.5,0,23.0,In-store
+2336,2025-11-18,Electronics,Wireless Earbuds,1,34.99,0,34.99,In-store
+2337,2025-11-01,Electronics,Power Bank,2,24.99,10,44.98,In-store
+2338,2025-11-26,Personal Care,Shampoo,1,5.99,0,5.99,In-store
+2339,2025-11-07,Clothing,Sneakers,1,54.99,0,54.99,Online
+2340,2025-11-18,Groceries,Milk 1L,4,1.6,5,6.08,Online
+2341,2025-11-15,Personal Care,Soap Pack,1,4.8,0,4.8,Online
+2342,2025-11-16,Clothing,Jeans,1,34.5,10,31.05,In-store
+2343,2025-11-07,Groceries,Coffee 250g,4,6.4,5,24.32,In-store
+2344,2025-11-03,Electronics,Wireless Earbuds,1,34.99,0,34.99,In-store
+2345,2025-11-09,Electronics,Wireless Earbuds,3,34.99,5,99.72,Online
+2346,2025-11-22,Groceries,Milk 1L,4,1.6,0,6.4,Online
+2347,2025-12-11,Personal Care,Hand Cream,1,6.2,0,6.2,In-store
+2348,2025-12-05,Electronics,LED Lamp,1,18.75,10,16.88,In-store
+2349,2025-12-06,Groceries,Coffee 250g,1,6.4,0,6.4,In-store
+2350,2025-12-26,Personal Care,Hand Cream,2,6.2,0,12.4,Online
+2351,2025-12-22,Clothing,Cap,1,11.25,5,10.69,In-store
+2352,2025-12-06,Groceries,Coffee 250g,2,6.4,0,12.8,Online
+2353,2025-12-07,Home & Kitchen,Non-stick Pan,1,22.99,0,22.99,In-store
+2354,2025-12-23,Groceries,Rice 5kg,2,8.99,0,17.98,In-store
+2355,2025-12-08,Groceries,Milk 1L,2,1.6,5,3.04,In-store
+2356,2025-12-23,Electronics,Phone Case,1,14.5,0,14.5,Online
+2357,2025-12-04,Groceries,Olive Oil 1L,4,11.5,0,46.0,Online
+2358,2025-12-24,Clothing,Sneakers,1,54.99,0,54.99,In-store
+2359,2025-12-24,Clothing,Cap,1,11.25,0,11.25,In-store
+2360,2025-12-24,Groceries,Milk 1L,3,1.6,10,4.32,Online
+2361,2025-12-18,Groceries,Rice 5kg,4,8.99,0,35.96,In-store
+2362,2025-12-22,Clothing,Sneakers,1,54.99,0,54.99,Online
+2363,2025-12-09,Groceries,Pasta 500g,1,1.85,15,1.57,In-store
+2364,2025-12-24,Electronics,Power Bank,1,24.99,5,23.74,In-store
+2365,2025-12-13,Groceries,Coffee 250g,1,6.4,0,6.4,In-store
+2366,2025-12-08,Groceries,Milk 1L,2,1.6,15,2.72,Online
+2367,2025-12-11,Electronics,Wireless Earbuds,3,34.99,0,104.97,In-store
+2368,2025-12-01,Clothing,T-Shirt,1,12.99,0,12.99,In-store
+2369,2025-12-16,Clothing,Hoodie,3,29.99,0,89.97,In-store
+2370,2025-12-08,Electronics,Wireless Earbuds,2,34.99,0,69.98,Online
+2371,2025-12-15,Home & Kitchen,Cutlery Set,1,19.5,0,19.5,In-store
+2372,2025-12-28,Groceries,Rice 5kg,3,8.99,0,26.97,Online
+2373,2025-12-10,Home & Kitchen,Non-stick Pan,3,22.99,0,68.97,In-store
+2374,2025-12-10,Electronics,Wireless Earbuds,2,34.99,0,69.98,Online
+2375,2025-12-20,Electronics,LED Lamp,2,18.75,0,37.5,Online
+2376,2025-12-20,Clothing,Sneakers,1,54.99,5,52.24,In-store
+2377,2025-12-07,Groceries,Rice 5kg,1,8.99,0,8.99,In-store
+2378,2025-12-19,Groceries,Rice 5kg,2,8.99,5,17.08,In-store
+2379,2025-12-15,Electronics,Phone Case,1,14.5,5,13.77,In-store
+2380,2025-12-14,Groceries,Rice 5kg,1,8.99,0,8.99,In-store
+2381,2025-12-25,Clothing,Hoodie,1,29.99,10,26.99,In-store
+2382,2025-12-01,Electronics,LED Lamp,1,18.75,0,18.75,In-store
+2383,2025-12-27,Clothing,Jeans,1,34.5,0,34.5,In-store
+2384,2025-12-07,Groceries,Pasta 500g,1,1.85,0,1.85,Online
+2385,2025-12-20,Electronics,Power Bank,2,24.99,15,42.48,Online
+2386,2025-12-14,Personal Care,Soap Pack,4,4.8,0,19.2,In-store
+2387,2025-12-21,Groceries,Rice 5kg,1,8.99,10,8.09,In-store
+2388,2025-12-25,Groceries,Milk 1L,1,1.6,0,1.6,Online
+2389,2025-12-01,Groceries,Coffee 250g,1,6.4,0,6.4,In-store
+2390,2025-12-15,Groceries,Rice 5kg,2,8.99,0,17.98,In-store
+2391,2025-12-07,Clothing,Hoodie,1,29.99,0,29.99,In-store
+2392,2025-12-18,Groceries,Pasta 500g,2,1.85,0,3.7,In-store
+2393,2025-12-01,Groceries,Olive Oil 1L,3,11.5,10,31.05,Online
+2394,2025-12-15,Groceries,Rice 5kg,1,8.99,0,8.99,In-store
+2395,2025-12-20,Home & Kitchen,Storage Box,4,7.5,15,25.5,Online
+2396,2025-12-05,Personal Care,Shampoo,1,5.99,10,5.39,Online
+2397,2025-12-14,Groceries,Coffee 250g,2,6.4,0,12.8,Online
+2398,2025-12-28,Groceries,Rice 5kg,2,8.99,0,17.98,In-store
+2399,2025-12-09,Home & Kitchen,Water Bottle,1,9.25,0,9.25,Online
+2400,2025-12-03,Personal Care,Soap Pack,3,4.8,0,14.4,Online
+2401,2025-12-25,Home & Kitchen,Cutlery Set,1,19.5,0,19.5,Online
+2402,2025-12-11,Home & Kitchen,Water Bottle,1,9.25,0,9.25,Online
+2403,2025-12-09,Clothing,Sneakers,2,54.99,0,109.98,In-store
+2404,2025-12-07,Clothing,Cap,2,11.25,0,22.5,In-store
+2405,2025-12-19,Groceries,Olive Oil 1L,1,11.5,10,10.35,In-store
+2406,2025-12-03,Home & Kitchen,Water Bottle,2,9.25,0,18.5,In-store
+2407,2025-12-20,Electronics,USB-C Cable,2,9.99,0,19.98,In-store
+2408,2025-12-11,Electronics,Power Bank,1,24.99,5,23.74,In-store
+2409,2025-12-12,Groceries,Coffee 250g,1,6.4,0,6.4,Online
+2410,2025-12-26,Groceries,Milk 1L,1,1.6,0,1.6,In-store
+2411,2025-12-07,Groceries,Rice 5kg,1,8.99,0,8.99,In-store
+2412,2025-12-22,Clothing,Hoodie,1,29.99,5,28.49,Online
+2413,2025-12-25,Groceries,Milk 1L,4,1.6,15,5.44,Online
+2414,2025-12-27,Clothing,Hoodie,1,29.99,0,29.99,In-store
+2415,2025-12-01,Personal Care,Hand Cream,2,6.2,5,11.78,In-store
+2416,2025-12-24,Electronics,USB-C Cable,3,9.99,0,29.97,Online
+2417,2025-12-15,Electronics,LED Lamp,2,18.75,0,37.5,Online
+2418,2025-12-25,Electronics,Wireless Earbuds,1,34.99,0,34.99,Online
+2419,2025-12-12,Electronics,Power Bank,1,24.99,0,24.99,In-store
+2420,2025-12-26,Personal Care,Toothpaste,4,3.4,0,13.6,In-store
+2421,2025-12-13,Electronics,USB-C Cable,1,9.99,0,9.99,Online
+2422,2025-12-26,Home & Kitchen,Water Bottle,1,9.25,0,9.25,In-store
+2423,2025-12-20,Groceries,Pasta 500g,2,1.85,5,3.52,In-store
+2424,2025-12-18,Electronics,Power Bank,1,24.99,0,24.99,In-store
+2425,2025-12-10,Electronics,Phone Case,2,14.5,0,29.0,In-store
+2426,2025-12-20,Groceries,Milk 1L,1,1.6,5,1.52,In-store
+2427,2025-12-07,Groceries,Rice 5kg,3,8.99,0,26.97,In-store
+2428,2025-12-01,Clothing,T-Shirt,1,12.99,0,12.99,In-store
+2429,2025-12-05,Personal Care,Hand Cream,1,6.2,15,5.27,In-store
+2430,2025-12-07,Electronics,Wireless Earbuds,1,34.99,10,31.49,In-store
+2431,2025-12-06,Groceries,Coffee 250g,2,6.4,0,12.8,In-store
+2432,2025-12-15,Personal Care,Soap Pack,1,4.8,5,4.56,In-store
+2433,2025-12-20,Groceries,Olive Oil 1L,1,11.5,5,10.92,Online
+2434,2025-12-19,Clothing,Cap,3,11.25,0,33.75,In-store
+2435,2025-12-26,Groceries,Coffee 250g,1,6.4,5,6.08,In-store
+2436,2025-12-20,Clothing,Jeans,1,34.5,0,34.5,Online
+2437,2025-12-23,Electronics,USB-C Cable,2,9.99,0,19.98,Online
+2438,2025-12-10,Groceries,Olive Oil 1L,1,11.5,0,11.5,In-store
+2439,2025-12-25,Groceries,Olive Oil 1L,3,11.5,0,34.5,In-store
+2440,2025-12-25,Personal Care,Shampoo,2,5.99,0,11.98,In-store
+2441,2025-12-01,Electronics,Phone Case,1,14.5,0,14.5,In-store
+2442,2025-12-28,Home & Kitchen,Towel Set,1,15.99,5,15.19,In-store
+2443,2025-12-11,Groceries,Pasta 500g,1,1.85,10,1.67,In-store
+2444,2025-12-08,Electronics,Power Bank,1,24.99,0,24.99,Online
+2445,2025-12-06,Electronics,Power Bank,2,24.99,5,47.48,Online
+2446,2025-12-13,Clothing,Jeans,1,34.5,0,34.5,In-store
+2447,2025-12-12,Clothing,T-Shirt,2,12.99,0,25.98,In-store
+2448,2025-12-27,Home & Kitchen,Cutlery Set,1,19.5,0,19.5,In-store
+2449,2025-12-02,Clothing,T-Shirt,1,12.99,0,12.99,In-store
+2450,2025-12-12,Groceries,Coffee 250g,2,6.4,10,11.52,Online
+2451,2025-12-11,Groceries,Rice 5kg,1,8.99,15,7.64,Online
+2452,2025-12-26,Clothing,T-Shirt,1,12.99,10,11.69,Online
+2453,2025-12-27,Clothing,Jeans,1,34.5,0,34.5,In-store
+2454,2025-12-13,Clothing,Jeans,2,34.5,10,62.1,Online
+2455,2025-12-01,Groceries,Olive Oil 1L,1,11.5,0,11.5,In-store
+2456,2025-12-22,Groceries,Coffee 250g,1,6.4,0,6.4,Online
+2457,2025-12-14,Clothing,Hoodie,1,29.99,10,26.99,In-store
+2458,2025-12-28,Clothing,T-Shirt,2,12.99,5,24.68,In-store
+2459,2025-12-23,Groceries,Rice 5kg,2,8.99,15,15.28,In-store
+2460,2025-12-23,Personal Care,Sunscreen SPF50,1,12.75,0,12.75,In-store
+2461,2025-12-19,Personal Care,Hand Cream,1,6.2,0,6.2,In-store
+2462,2025-12-01,Electronics,USB-C Cable,1,9.99,5,9.49,In-store
+2463,2025-12-25,Clothing,T-Shirt,1,12.99,5,12.34,In-store
+2464,2025-12-05,Groceries,Olive Oil 1L,1,11.5,0,11.5,In-store
+2465,2025-12-15,Clothing,Jeans,3,34.5,0,103.5,Online
+2466,2025-12-02,Groceries,Pasta 500g,1,1.85,5,1.76,In-store
+2467,2025-12-24,Personal Care,Toothpaste,2,3.4,0,6.8,In-store
+2468,2025-12-08,Groceries,Milk 1L,1,1.6,10,1.44,Online
+2469,2025-12-11,Home & Kitchen,Storage Box,2,7.5,0,15.0,In-store
+2470,2025-12-07,Clothing,T-Shirt,3,12.99,0,38.97,In-store
+2471,2025-12-18,Personal Care,Sunscreen SPF50,1,12.75,0,12.75,Online
+2472,2025-12-15,Personal Care,Sunscreen SPF50,1,12.75,0,12.75,In-store
+2473,2025-12-10,Home & Kitchen,Storage Box,1,7.5,0,7.5,In-store
+2474,2025-12-03,Electronics,USB-C Cable,1,9.99,5,9.49,Online
+2475,2025-12-17,Electronics,Power Bank,1,24.99,0,24.99,In-store
+2476,2025-12-01,Electronics,USB-C Cable,2,9.99,5,18.98,Online
+2477,2025-12-20,Electronics,Wireless Earbuds,2,34.99,10,62.98,In-store
+2478,2025-12-15,Clothing,Jeans,1,34.5,0,34.5,In-store
+2479,2025-12-16,Clothing,Sneakers,1,54.99,0,54.99,In-store
+2480,2025-12-24,Personal Care,Shampoo,1,5.99,0,5.99,In-store
+2481,2025-12-12,Electronics,Power Bank,4,24.99,15,84.97,In-store
+2482,2025-12-04,Groceries,Milk 1L,1,1.6,10,1.44,In-store
+2483,2025-12-25,Clothing,Jeans,2,34.5,15,58.65,Online
+2484,2025-12-12,Home & Kitchen,Cutlery Set,2,19.5,0,39.0,Online
+2485,2025-12-02,Clothing,Sneakers,2,54.99,0,109.98,Online
+2486,2025-12-09,Electronics,Wireless Earbuds,2,34.99,0,69.98,In-store
+2487,2025-12-22,Personal Care,Sunscreen SPF50,1,12.75,0,12.75,Online
+2488,2025-12-13,Groceries,Rice 5kg,2,8.99,10,16.18,Online
+2489,2025-12-14,Personal Care,Shampoo,1,5.99,0,5.99,In-store
+2490,2025-12-13,Electronics,Phone Case,1,14.5,0,14.5,In-store
+2491,2025-12-26,Home & Kitchen,Non-stick Pan,1,22.99,0,22.99,In-store
+2492,2025-12-10,Groceries,Olive Oil 1L,3,11.5,0,34.5,In-store
+2493,2025-12-23,Groceries,Coffee 250g,1,6.4,0,6.4,In-store
+2494,2025-12-12,Electronics,Phone Case,2,14.5,0,29.0,In-store
+2495,2025-12-15,Groceries,Coffee 250g,1,6.4,10,5.76,In-store
+2496,2025-12-25,Groceries,Olive Oil 1L,1,11.5,0,11.5,In-store
+2497,2025-12-04,Personal Care,Hand Cream,1,6.2,10,5.58,Online
+2498,2025-12-03,Groceries,Pasta 500g,1,1.85,0,1.85,In-store
+2499,2025-12-01,Clothing,Sneakers,1,54.99,5,52.24,In-store
+2500,2025-12-02,Home & Kitchen,Non-stick Pan,2,22.99,5,43.68,In-store
+2501,2025-12-25,Clothing,T-Shirt,1,12.99,0,12.99,In-store
+2502,2025-12-22,Electronics,Phone Case,2,14.5,0,29.0,Online
+2503,2025-12-13,Personal Care,Sunscreen SPF50,4,12.75,0,51.0,In-store
+2504,2025-12-28,Personal Care,Toothpaste,2,3.4,0,6.8,Online
+2505,2025-12-17,Home & Kitchen,Storage Box,1,7.5,0,7.5,In-store
+2506,2025-12-22,Home & Kitchen,Storage Box,1,7.5,0,7.5,Online
+2507,2025-12-27,Electronics,USB-C Cable,1,9.99,0,9.99,In-store
+2508,2025-12-22,Clothing,T-Shirt,4,12.99,5,49.36,In-store
+2509,2025-12-12,Clothing,Sneakers,2,54.99,5,104.48,In-store
+2510,2025-12-04,Personal Care,Hand Cream,4,6.2,10,22.32,Online
+2511,2025-12-19,Groceries,Olive Oil 1L,2,11.5,10,20.7,Online
+2512,2025-12-10,Home & Kitchen,Non-stick Pan,1,22.99,5,21.84,Online
+2513,2025-12-04,Personal Care,Hand Cream,1,6.2,0,6.2,In-store
+2514,2025-12-22,Clothing,Jeans,1,34.5,5,32.77,Online
+2515,2025-12-13,Groceries,Rice 5kg,1,8.99,10,8.09,Online
+2516,2025-12-22,Groceries,Pasta 500g,2,1.85,15,3.15,In-store
+2517,2025-12-26,Groceries,Milk 1L,2,1.6,0,3.2,Online
+2518,2025-12-21,Personal Care,Soap Pack,2,4.8,0,9.6,In-store
+2519,2025-12-28,Personal Care,Hand Cream,2,6.2,5,11.78,In-store
+2520,2025-12-03,Groceries,Pasta 500g,1,1.85,0,1.85,In-store
+2521,2025-12-12,Clothing,Jeans,2,34.5,0,69.0,In-store
+2522,2025-12-02,Groceries,Coffee 250g,2,6.4,0,12.8,In-store
+2523,2025-12-12,Groceries,Coffee 250g,4,6.4,0,25.6,Online
+2524,2025-12-08,Personal Care,Sunscreen SPF50,1,12.75,0,12.75,In-store
